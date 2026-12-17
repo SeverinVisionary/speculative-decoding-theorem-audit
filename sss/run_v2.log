@@ -1,0 +1,286 @@
+== try T4
+[colab] Creating session 'run-<session-id>'...
+[colab] Session READY (run-<session-id>). Executing real_models_v2.py...
+[   16.7s] GPU Tesla T4
+/usr/local/lib/python3.13/dist-packages/huggingface_hub/utils/_auth.py:138: UserWarning: 
+[line removed by the deposit build: Hugging Face credential lookup warning]
+[line removed by the deposit build: Hugging Face credential lookup warning]
+[line removed by the deposit build: Hugging Face credential lookup warning]
+[line removed by the deposit build: Hugging Face credential lookup warning]
+README.md:   0%|          | 0.00/7.47k [00:00<?, ?B/s]
+data/train-00000-of-00001-a09b74b3ef9c3b(…): reconstructing file:   0%|         
+|  0.00B / 24.2MB            
+data/train-00000-of-00001-a09b74b3ef9c3b(…): downloading bytes:           |  
+0.00B            
+Generating train split:   0%|          | 0/52002 [00:00<?, ? examples/s]
+README.md:   0%|          | 0.00/7.93k [00:00<?, ?B/s]
+main/train-00000-of-00001.parquet: reconstructing file:   0%|          |  0.00B 
+/ 2.31MB            
+main/train-00000-of-00001.parquet: downloading bytes:           |  0.00B        
+main/test-00000-of-00001.parquet: reconstructing file:   0%|          |  0.00B /
+419kB            
+main/test-00000-of-00001.parquet: downloading bytes:           |  0.00B         
+Generating train split:   0%|          | 0/7473 [00:00<?, ? examples/s]
+Generating test split:   0%|          | 0/1319 [00:00<?, ? examples/s]
+config.json:   0%|          | 0.00/908 [00:00<?, ?B/s]
+tokenizer_config.json:   0%|          | 0.00/3.76k [00:00<?, ?B/s]
+vocab.json:   0%|          | 0.00/801k [00:00<?, ?B/s]
+merges.txt:   0%|          | 0.00/466k [00:00<?, ?B/s]
+special_tokens_map.json:   0%|          | 0.00/655 [00:00<?, ?B/s]
+tokenizer.json:   0%|          | 0.00/2.10M [00:00<?, ?B/s]
+config.json:   0%|          | 0.00/635 [00:00<?, ?B/s]
+tokenizer_config.json:   0%|          | 0.00/3.66k [00:00<?, ?B/s]
+vocab.json:   0%|          | 0.00/801k [00:00<?, ?B/s]
+merges.txt:   0%|          | 0.00/466k [00:00<?, ?B/s]
+special_tokens_map.json:   0%|          | 0.00/831 [00:00<?, ?B/s]
+tokenizer.json:   0%|          | 0.00/2.10M [00:00<?, ?B/s]
+config.json:   0%|          | 0.00/861 [00:00<?, ?B/s]
+tokenizer_config.json:   0%|          | 0.00/3.76k [00:00<?, ?B/s]
+vocab.json:   0%|          | 0.00/801k [00:00<?, ?B/s]
+merges.txt:   0%|          | 0.00/466k [00:00<?, ?B/s]
+special_tokens_map.json:   0%|          | 0.00/655 [00:00<?, ?B/s]
+tokenizer.json:   0%|          | 0.00/2.10M [00:00<?, ?B/s]
+config.json:   0%|          | 0.00/689 [00:00<?, ?B/s]
+tokenizer_config.json:   0%|          | 0.00/3.66k [00:00<?, ?B/s]
+vocab.json:   0%|          | 0.00/801k [00:00<?, ?B/s]
+merges.txt:   0%|          | 0.00/466k [00:00<?, ?B/s]
+special_tokens_map.json:   0%|          | 0.00/831 [00:00<?, ?B/s]
+tokenizer.json:   0%|          | 0.00/2.10M [00:00<?, ?B/s]
+config.json:   0%|          | 0.00/846 [00:00<?, ?B/s]
+tokenizer_config.json:   0%|          | 0.00/3.76k [00:00<?, ?B/s]
+vocab.json:   0%|          | 0.00/801k [00:00<?, ?B/s]
+merges.txt:   0%|          | 0.00/466k [00:00<?, ?B/s]
+special_tokens_map.json:   0%|          | 0.00/655 [00:00<?, ?B/s]
+tokenizer.json:   0%|          | 0.00/2.10M [00:00<?, ?B/s]
+model.safetensors: reconstructing file:   0%|          |  0.00B / 3.42GB        
+model.safetensors: downloading bytes:           |  0.00B            
+Loading weights:   0%|          | 0/218 [00:00<?, ?it/s]
+generation_config.json:   0%|          | 0.00/132 [00:00<?, ?B/s]
+[  109.7s] loaded HuggingFaceTB/SmolLM2-1.7B-Instruct
+model.safetensors: reconstructing file:   0%|          |  0.00B /  269MB        
+model.safetensors: downloading bytes:           |  0.00B            
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]
+generation_config.json:   0%|          | 0.00/132 [00:00<?, ?B/s]
+[  114.3s] loaded HuggingFaceTB/SmolLM2-135M-Instruct
+model.safetensors: reconstructing file:   0%|          |  0.00B /  724MB        
+model.safetensors: downloading bytes:           |  0.00B            
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]
+generation_config.json:   0%|          | 0.00/111 [00:00<?, ?B/s]
+[  122.5s] loaded HuggingFaceTB/SmolLM2-360M
+model.safetensors: reconstructing file:   0%|          |  0.00B /  724MB        
+model.safetensors: downloading bytes:           |  0.00B            
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]
+generation_config.json:   0%|          | 0.00/132 [00:00<?, ?B/s]
+[  141.4s] loaded HuggingFaceTB/SmolLM2-360M-Instruct
+[  147.2s] smollm2 phase 1 prompt 0
+[  161.4s] smollm2 phase 1 prompt 5
+[  176.6s] smollm2 phase 1 prompt 10
+[  190.0s] smollm2 phase 1 prompt 15
+[  206.3s] smollm2 phase 1 prompt 20
+[  221.0s] smollm2 phase 1 prompt 25
+[  237.4s] smollm2 phase 1 prompt 30
+[  253.9s] smollm2 phase 1 prompt 35
+[  263.5s] smollm2 phase 1 prompt 40
+[  281.1s] smollm2 phase 1 prompt 45
+[  295.5s] smollm2 phase 1 prompt 50
+[  303.7s] smollm2 phase 1 prompt 55
+[  314.2s] smollm2 phase 1 prompt 60
+[  328.4s] smollm2 phase 1 prompt 65
+[  346.8s] smollm2 phase 1 prompt 70
+[  359.3s] smollm2 phase 1 prompt 75
+[  377.2s] smollm2 phase 1 prompt 80
+[  394.8s] smollm2 phase 1 prompt 85
+[  408.7s] smollm2 phase 1 prompt 90
+[  425.0s] smollm2 phase 1 prompt 95
+[  444.5s] smollm2 phase 1 prompt 100
+[  464.8s] smollm2 phase 1 prompt 105
+[  485.2s] smollm2 phase 1 prompt 110
+[  505.4s] smollm2 phase 1 prompt 115
+[  525.7s] smollm2 phase 1 prompt 120
+[  546.3s] smollm2 phase 1 prompt 125
+[  564.3s] smollm2 phase 1 prompt 130
+[  584.5s] smollm2 phase 1 prompt 135
+[  604.7s] smollm2 phase 1 prompt 140
+[  621.3s] smollm2 phase 1 prompt 145
+model.safetensors: reconstructing file:   0%|          |  0.00B / 3.42GB        
+model.safetensors: downloading bytes:           |  0.00B            
+Loading weights:   0%|          | 0/218 [00:00<?, ?it/s]
+generation_config.json:   0%|          | 0.00/111 [00:00<?, ?B/s]
+[  702.6s] loaded HuggingFaceTB/SmolLM2-1.7B
+[  703.1s] smollm2 phase 2 0
+[  711.1s] smollm2 phase 2 25
+[  719.3s] smollm2 phase 2 50
+[  726.9s] smollm2 phase 2 75
+[  736.6s] smollm2 phase 2 100
+[  748.8s] smollm2 phase 2 125
+RESULT_JSON smollm2 {"m1": {"K2": {"drafters": {"SmolLM2-135M-Instruct@T1.0": {"paper": 2.2052093075242065, "repaired": 2.2111821054067624, "n": 150}, "SmolLM2-360M-Instruct@T0.6": {"paper": 2.333642879222991, "repaired": 2.3321184469526886, "n": 150}, "SmolLM2-360M-Instruct@T1.0": {"paper": 2.3623261180164596, "repaired": 2.365641949903765, "n": 150}, "SmolLM2-360M-Instruct@T1.4": {"paper": 2.1200925514448814, "repaired": 2.124412665919076, "n": 150}, "SmolLM2-360M@T1.0": {"paper": 2.029069832082737, "repaired": 2.0316871212616534, "n": 150}}, "n_common": 150, "rank_paper": ["SmolLM2-360M-Instruct@T1.0", "SmolLM2-360M-Instruct@T0.6", "SmolLM2-135M-Instruct@T1.0", "SmolLM2-360M-Instruct@T1.4", "SmolLM2-360M@T1.0"], "rank_repaired": ["SmolLM2-360M-Instruct@T1.0", "SmolLM2-360M-Instruct@T0.6", "SmolLM2-135M-Instruct@T1.0", "SmolLM2-360M-Instruct@T1.4", "SmolLM2-360M@T1.0"], "boot_argmax_differs": 0.0, "boot_pair_reversal": {"SmolLM2-135M-Instruct@T1.0|SmolLM2-360M-Instruct@T0.6": 0.0, "SmolLM2-135M-Instruct@T1.0|SmolLM2-360M-Instruct@T1.0": 0.0, "SmolLM2-135M-Instruct@T1.0|SmolLM2-360M-Instruct@T1.4": 0.0, "SmolLM2-135M-Instruct@T1.0|SmolLM2-360M@T1.0": 0.0, "SmolLM2-360M-Instruct@T0.6|SmolLM2-360M-Instruct@T1.0": 0.0, "SmolLM2-360M-Instruct@T0.6|SmolLM2-360M-Instruct@T1.4": 0.0, "SmolLM2-360M-Instruct@T0.6|SmolLM2-360M@T1.0": 0.0, "SmolLM2-360M-Instruct@T1.0|SmolLM2-360M-Instruct@T1.4": 0.0, "SmolLM2-360M-Instruct@T1.0|SmolLM2-360M@T1.0": 0.0, "SmolLM2-360M-Instruct@T1.4|SmolLM2-360M@T1.0": 0.0}}, "K4": {"drafters": {"SmolLM2-135M-Instruct@T1.0": {"paper": 2.864355717576199, "repaired": 2.863219546687485, "n": 149}, "SmolLM2-360M-Instruct@T0.6": {"paper": 3.138403879259942, "repaired": 3.119453447688207, "n": 149}, "SmolLM2-360M-Instruct@T1.0": {"paper": 3.205528964506113, "repaired": 3.187430766485559, "n": 149}, "SmolLM2-360M-Instruct@T1.4": {"paper": 2.684145396976518, "repaired": 2.6770581584512687, "n": 149}, "SmolLM2-360M@T1.0": {"paper": 2.530402492630159, "repaired": 2.528633788097334, "n": 149}}, "n_common": 149, "rank_paper": ["SmolLM2-360M-Instruct@T1.0", "SmolLM2-360M-Instruct@T0.6", "SmolLM2-135M-Instruct@T1.0", "SmolLM2-360M-Instruct@T1.4", "SmolLM2-360M@T1.0"], "rank_repaired": ["SmolLM2-360M-Instruct@T1.0", "SmolLM2-360M-Instruct@T0.6", "SmolLM2-135M-Instruct@T1.0", "SmolLM2-360M-Instruct@T1.4", "SmolLM2-360M@T1.0"], "boot_argmax_differs": 0.0, "boot_pair_reversal": {"SmolLM2-135M-Instruct@T1.0|SmolLM2-360M-Instruct@T0.6": 0.0, "SmolLM2-135M-Instruct@T1.0|SmolLM2-360M-Instruct@T1.0": 0.0, "SmolLM2-135M-Instruct@T1.0|SmolLM2-360M-Instruct@T1.4": 0.0, "SmolLM2-135M-Instruct@T1.0|SmolLM2-360M@T1.0": 0.0, "SmolLM2-360M-Instruct@T0.6|SmolLM2-360M-Instruct@T1.0": 0.0, "SmolLM2-360M-Instruct@T0.6|SmolLM2-360M-Instruct@T1.4": 0.0, "SmolLM2-360M-Instruct@T0.6|SmolLM2-360M@T1.0": 0.0, "SmolLM2-360M-Instruct@T1.0|SmolLM2-360M-Instruct@T1.4": 0.0, "SmolLM2-360M-Instruct@T1.0|SmolLM2-360M@T1.0": 0.0, "SmolLM2-360M-Instruct@T1.4|SmolLM2-360M@T1.0": 0.0}}, "K8": {"drafters": {"SmolLM2-135M-Instruct@T1.0": {"paper": 3.467933205054854, "repaired": 3.4662816471298905, "n": 147}, "SmolLM2-360M-Instruct@T0.6": {"paper": 4.02798935262352, "repaired": 3.9752578954383533, "n": 147}, "SmolLM2-360M-Instruct@T1.0": {"paper": 4.123429132283745, "repaired": 4.073077293195177, "n": 147}, "SmolLM2-360M-Instruct@T1.4": {"paper": 3.1602162534701588, "repaired": 3.1497997016832135, "n": 147}, "SmolLM2-360M@T1.0": {"paper": 2.9055022735721856, "repaired": 2.901552699174837, "n": 147}}, "n_common": 147, "rank_paper": ["SmolLM2-360M-Instruct@T1.0", "SmolLM2-360M-Instruct@T0.6", "SmolLM2-135M-Instruct@T1.0", "SmolLM2-360M-Instruct@T1.4", "SmolLM2-360M@T1.0"], "rank_repaired": ["SmolLM2-360M-Instruct@T1.0", "SmolLM2-360M-Instruct@T0.6", "SmolLM2-135M-Instruct@T1.0", "SmolLM2-360M-Instruct@T1.4", "SmolLM2-360M@T1.0"], "boot_argmax_differs": 0.011, "boot_pair_reversal": {"SmolLM2-135M-Instruct@T1.0|SmolLM2-360M-Instruct@T0.6": 0.0, "SmolLM2-135M-Instruct@T1.0|SmolLM2-360M-Instruct@T1.0": 0.0, "SmolLM2-135M-Instruct@T1.0|SmolLM2-360M-Instruct@T1.4": 0.0, "SmolLM2-135M-Instruct@T1.0|SmolLM2-360M@T1.0": 0.0, "SmolLM2-360M-Instruct@T0.6|SmolLM2-360M-Instruct@T1.0": 0.011, "SmolLM2-360M-Instruct@T0.6|SmolLM2-360M-Instruct@T1.4": 0.0, "SmolLM2-360M-Instruct@T0.6|SmolLM2-360M@T1.0": 0.0, "SmolLM2-360M-Instruct@T1.0|SmolLM2-360M-Instruct@T1.4": 0.0, "SmolLM2-360M-Instruct@T1.0|SmolLM2-360M@T1.0": 0.0, "SmolLM2-360M-Instruct@T1.4|SmolLM2-360M@T1.0": 0.0}}}, "m2": {"n_tokens": 11887, "tv_mean": 0.18416058744731428, "tv_median": 0.12652672038438323, "tv_p90": 0.4485054720251074, "tv_max": 0.9700622203812795, "ref_to_opt_mean": 0.40385888407280857, "ratio_of_means": 0.45600231840910405, "P_mass_minmax": [0.9999996513095271, 1.0000006038642617]}, "m3_target": {"n_positions": 11887, "pairs": 49991, "discordant_frac": 0.05288952011362045, "lin_a": 0.9650496787966865, "lin_b": 0.23804459294447886, "lin_r2": 0.8698208467619034, "maxp_range_at_fixed_H": {"H[0.5,0.6)": {"n": 378, "maxp_min": 0.7157539129257202, "maxp_max": 0.9345910549163818}, "H[1.0,1.1)": {"n": 297, "maxp_min": 0.39474159479141235, "maxp_max": 0.8456323146820068}, "H[2.0,2.1)": {"n": 201, "maxp_min": 0.21395501494407654, "maxp_max": 0.6657692790031433}}}, "n_prompts": 150, "config": {"target": "HuggingFaceTB/SmolLM2-1.7B-Instruct", "pool": [["HuggingFaceTB/SmolLM2-360M-Instruct", 0.6], ["HuggingFaceTB/SmolLM2-360M-Instruct", 1.0], ["HuggingFaceTB/SmolLM2-360M-Instruct", 1.4], ["HuggingFaceTB/SmolLM2-135M-Instruct", 1.0], ["HuggingFaceTB/SmolLM2-360M", 1.0]], "m2": ["HuggingFaceTB/SmolLM2-1.7B", "HuggingFaceTB/SmolLM2-360M", "HuggingFaceTB/SmolLM2-360M-Instruct"], "tpl": {}}, "seconds": 758.8299868106842}
+config.json:   0%|          | 0.00/726 [00:00<?, ?B/s]
+tokenizer_config.json:   0%|          | 0.00/9.73k [00:00<?, ?B/s]
+vocab.json:   0%|          | 0.00/2.78M [00:00<?, ?B/s]
+merges.txt:   0%|          | 0.00/1.67M [00:00<?, ?B/s]
+tokenizer.json: reconstructing file:   0%|          |  0.00B / 11.4MB           
+tokenizer.json: downloading bytes:           |  0.00B            
+config.json:   0%|          | 0.00/726 [00:00<?, ?B/s]
+tokenizer_config.json:   0%|          | 0.00/9.73k [00:00<?, ?B/s]
+vocab.json:   0%|          | 0.00/2.78M [00:00<?, ?B/s]
+merges.txt:   0%|          | 0.00/1.67M [00:00<?, ?B/s]
+config.json:   0%|          | 0.00/727 [00:00<?, ?B/s]
+tokenizer_config.json:   0%|          | 0.00/9.68k [00:00<?, ?B/s]
+vocab.json:   0%|          | 0.00/2.78M [00:00<?, ?B/s]
+merges.txt:   0%|          | 0.00/1.67M [00:00<?, ?B/s]
+tokenizer.json:   0%|          | 0.00/7.03M [00:00<?, ?B/s]
+config.json:   0%|          | 0.00/727 [00:00<?, ?B/s]
+tokenizer_config.json:   0%|          | 0.00/9.68k [00:00<?, ?B/s]
+vocab.json:   0%|          | 0.00/2.78M [00:00<?, ?B/s]
+merges.txt:   0%|          | 0.00/1.67M [00:00<?, ?B/s]
+tokenizer.json:   0%|          | 0.00/7.03M [00:00<?, ?B/s]
+model.safetensors.index.json:   0%|          | 0.00/25.6k [00:00<?, ?B/s]
+Downloading bytes:           |  0.00B            
+Reconstructing (incomplete total...): |          |  0.00B /  0.00B            
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]
+generation_config.json:   0%|          | 0.00/239 [00:00<?, ?B/s]
+[  888.7s] loaded Qwen/Qwen3-1.7B
+model.safetensors: reconstructing file:   0%|          |  0.00B / 1.50GB        
+model.safetensors: downloading bytes:           |  0.00B            
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]
+generation_config.json:   0%|          | 0.00/239 [00:00<?, ?B/s]
+[  929.9s] loaded Qwen/Qwen3-0.6B
+model.safetensors: reconstructing file:   0%|          |  0.00B / 1.19GB        
+model.safetensors: downloading bytes:           |  0.00B            
+Loading weights:   0%|          | 0/310 [00:00<?, ?it/s]
+generation_config.json:   0%|          | 0.00/138 [00:00<?, ?B/s]
+[  977.6s] loaded Qwen/Qwen3-0.6B-Base
+[  982.7s] qwen3 phase 1 prompt 0
+[ 1004.4s] qwen3 phase 1 prompt 5
+[ 1022.8s] qwen3 phase 1 prompt 10
+[ 1046.0s] qwen3 phase 1 prompt 15
+[ 1066.0s] qwen3 phase 1 prompt 20
+[ 1089.0s] qwen3 phase 1 prompt 25
+[ 1107.2s] qwen3 phase 1 prompt 30
+[ 1127.0s] qwen3 phase 1 prompt 35
+[ 1139.4s] qwen3 phase 1 prompt 40
+[ 1161.2s] qwen3 phase 1 prompt 45
+[ 1177.7s] qwen3 phase 1 prompt 50
+[ 1196.8s] qwen3 phase 1 prompt 55
+[ 1209.7s] qwen3 phase 1 prompt 60
+[ 1230.2s] qwen3 phase 1 prompt 65
+[ 1253.3s] qwen3 phase 1 prompt 70
+[ 1276.8s] qwen3 phase 1 prompt 75
+[ 1296.1s] qwen3 phase 1 prompt 80
+[ 1318.8s] qwen3 phase 1 prompt 85
+[ 1338.1s] qwen3 phase 1 prompt 90
+[ 1356.9s] qwen3 phase 1 prompt 95
+[ 1380.4s] qwen3 phase 1 prompt 100
+[ 1404.7s] qwen3 phase 1 prompt 105
+[ 1428.9s] qwen3 phase 1 prompt 110
+[ 1453.2s] qwen3 phase 1 prompt 115
+[ 1477.4s] qwen3 phase 1 prompt 120
+[ 1502.2s] qwen3 phase 1 prompt 125
+[ 1526.3s] qwen3 phase 1 prompt 130
+[ 1550.4s] qwen3 phase 1 prompt 135
+[ 1574.7s] qwen3 phase 1 prompt 140
+[ 1598.6s] qwen3 phase 1 prompt 145
+model.safetensors: reconstructing file:   0%|          |  0.00B / 3.44GB        
+model.safetensors: downloading bytes:           |  0.00B            
+Loading weights:   0%|          | 0/310 [00:00<?, ?it/s]
+generation_config.json:   0%|          | 0.00/138 [00:00<?, ?B/s]
+[ 1861.8s] loaded Qwen/Qwen3-1.7B-Base
+[ 1862.7s] qwen3 phase 2 0
+[ 1871.4s] qwen3 phase 2 25
+[ 1879.4s] qwen3 phase 2 50
+[ 1888.4s] qwen3 phase 2 75
+[ 1898.2s] qwen3 phase 2 100
+[ 1912.2s] qwen3 phase 2 125
+RESULT_JSON qwen3 {"m1": {"K2": {"drafters": {"Qwen3-0.6B-Base@T1.0": {"paper": 2.2279346710005203, "repaired": 2.2244464700575626, "n": 149}, "Qwen3-0.6B@T0.6": {"paper": 2.4078813916310917, "repaired": 2.4112090790749954, "n": 149}, "Qwen3-0.6B@T1.0": {"paper": 2.3537036307142394, "repaired": 2.3584865281196694, "n": 149}, "Qwen3-0.6B@T1.4": {"paper": 2.222147046173721, "repaired": 2.2263884435049675, "n": 149}}, "n_common": 149, "rank_paper": ["Qwen3-0.6B@T0.6", "Qwen3-0.6B@T1.0", "Qwen3-0.6B-Base@T1.0", "Qwen3-0.6B@T1.4"], "rank_repaired": ["Qwen3-0.6B@T0.6", "Qwen3-0.6B@T1.0", "Qwen3-0.6B@T1.4", "Qwen3-0.6B-Base@T1.0"], "boot_argmax_differs": 0.0, "boot_pair_reversal": {"Qwen3-0.6B-Base@T1.0|Qwen3-0.6B@T0.6": 0.0, "Qwen3-0.6B-Base@T1.0|Qwen3-0.6B@T1.0": 0.0, "Qwen3-0.6B-Base@T1.0|Qwen3-0.6B@T1.4": 0.2905, "Qwen3-0.6B@T0.6|Qwen3-0.6B@T1.0": 0.0, "Qwen3-0.6B@T0.6|Qwen3-0.6B@T1.4": 0.0, "Qwen3-0.6B@T1.0|Qwen3-0.6B@T1.4": 0.0}}, "K4": {"drafters": {"Qwen3-0.6B-Base@T1.0": {"paper": 2.946416032306148, "repaired": 2.938304558669484, "n": 149}, "Qwen3-0.6B@T0.6": {"paper": 3.343128873784791, "repaired": 3.3498033995798364, "n": 149}, "Qwen3-0.6B@T1.0": {"paper": 3.214885162203972, "repaired": 3.2223946757387276, "n": 149}, "Qwen3-0.6B@T1.4": {"paper": 2.9294182359794494, "repaired": 2.934292619469895, "n": 149}}, "n_common": 149, "rank_paper": ["Qwen3-0.6B@T0.6", "Qwen3-0.6B@T1.0", "Qwen3-0.6B-Base@T1.0", "Qwen3-0.6B@T1.4"], "rank_repaired": ["Qwen3-0.6B@T0.6", "Qwen3-0.6B@T1.0", "Qwen3-0.6B-Base@T1.0", "Qwen3-0.6B@T1.4"], "boot_argmax_differs": 0.0, "boot_pair_reversal": {"Qwen3-0.6B-Base@T1.0|Qwen3-0.6B@T0.6": 0.0, "Qwen3-0.6B-Base@T1.0|Qwen3-0.6B@T1.0": 0.0, "Qwen3-0.6B-Base@T1.0|Qwen3-0.6B@T1.4": 0.2145, "Qwen3-0.6B@T0.6|Qwen3-0.6B@T1.0": 0.0, "Qwen3-0.6B@T0.6|Qwen3-0.6B@T1.4": 0.0, "Qwen3-0.6B@T1.0|Qwen3-0.6B@T1.4": 0.0}}, "K8": {"drafters": {"Qwen3-0.6B-Base@T1.0": {"paper": 3.684072858804129, "repaired": 3.6673331758890355, "n": 149}, "Qwen3-0.6B@T0.6": {"paper": 4.483064080467559, "repaired": 4.491906453150142, "n": 149}, "Qwen3-0.6B@T1.0": {"paper": 4.216160935768222, "repaired": 4.222598970454564, "n": 149}, "Qwen3-0.6B@T1.4": {"paper": 3.6856514454167337, "repaired": 3.686374428653392, "n": 149}}, "n_common": 149, "rank_paper": ["Qwen3-0.6B@T0.6", "Qwen3-0.6B@T1.0", "Qwen3-0.6B@T1.4", "Qwen3-0.6B-Base@T1.0"], "rank_repaired": ["Qwen3-0.6B@T0.6", "Qwen3-0.6B@T1.0", "Qwen3-0.6B@T1.4", "Qwen3-0.6B-Base@T1.0"], "boot_argmax_differs": 0.0, "boot_pair_reversal": {"Qwen3-0.6B-Base@T1.0|Qwen3-0.6B@T0.6": 0.0, "Qwen3-0.6B-Base@T1.0|Qwen3-0.6B@T1.0": 0.0, "Qwen3-0.6B-Base@T1.0|Qwen3-0.6B@T1.4": 0.15, "Qwen3-0.6B@T0.6|Qwen3-0.6B@T1.0": 0.0, "Qwen3-0.6B@T0.6|Qwen3-0.6B@T1.4": 0.0, "Qwen3-0.6B@T1.0|Qwen3-0.6B@T1.4": 0.0}}}, "m2": {"n_tokens": 12990, "tv_mean": 0.08168341693001532, "tv_median": 0.01994797599227219, "tv_p90": 0.2491013678716079, "tv_max": 0.9620763700295702, "ref_to_opt_mean": 0.22723191427930017, "ratio_of_means": 0.359471587382813, "P_mass_minmax": [0.999999687962089, 1.0000007266232152]}, "m3_target": {"n_positions": 12990, "pairs": 48065, "discordant_frac": 0.016165609071049622, "lin_a": 0.9978655641564024, "lin_b": 0.34485617918788636, "lin_r2": 0.893095396227567, "maxp_range_at_fixed_H": {"H[0.5,0.6)": {"n": 440, "maxp_min": 0.7132486701011658, "maxp_max": 0.9114827513694763}, "H[1.0,1.1)": {"n": 212, "maxp_min": 0.37705114483833313, "maxp_max": 0.8179510831832886}, "H[2.0,2.1)": {"n": 30, "maxp_min": 0.23221713304519653, "maxp_max": 0.5382550358772278}}}, "n_prompts": 149, "config": {"target": "Qwen/Qwen3-1.7B", "pool": [["Qwen/Qwen3-0.6B", 0.6], ["Qwen/Qwen3-0.6B", 1.0], ["Qwen/Qwen3-0.6B", 1.4], ["Qwen/Qwen3-0.6B-Base", 1.0]], "m2": ["Qwen/Qwen3-1.7B-Base", "Qwen/Qwen3-0.6B-Base", "Qwen/Qwen3-0.6B"], "tpl": {"enable_thinking": false}}, "seconds": 1924.3674318790436}
+config.json:   0%|          | 0.00/660 [00:00<?, ?B/s]
+tokenizer_config.json:   0%|          | 0.00/7.30k [00:00<?, ?B/s]
+vocab.json:   0%|          | 0.00/2.78M [00:00<?, ?B/s]
+merges.txt:   0%|          | 0.00/1.67M [00:00<?, ?B/s]
+tokenizer.json:   0%|          | 0.00/7.03M [00:00<?, ?B/s]
+config.json:   0%|          | 0.00/681 [00:00<?, ?B/s]
+tokenizer_config.json:   0%|          | 0.00/7.23k [00:00<?, ?B/s]
+vocab.json:   0%|          | 0.00/2.78M [00:00<?, ?B/s]
+merges.txt:   0%|          | 0.00/1.67M [00:00<?, ?B/s]
+tokenizer.json:   0%|          | 0.00/7.03M [00:00<?, ?B/s]
+config.json:   0%|          | 0.00/659 [00:00<?, ?B/s]
+tokenizer_config.json:   0%|          | 0.00/7.30k [00:00<?, ?B/s]
+vocab.json:   0%|          | 0.00/2.78M [00:00<?, ?B/s]
+merges.txt:   0%|          | 0.00/1.67M [00:00<?, ?B/s]
+tokenizer.json:   0%|          | 0.00/7.03M [00:00<?, ?B/s]
+config.json:   0%|          | 0.00/684 [00:00<?, ?B/s]
+tokenizer_config.json:   0%|          | 0.00/7.23k [00:00<?, ?B/s]
+vocab.json:   0%|          | 0.00/2.78M [00:00<?, ?B/s]
+merges.txt:   0%|          | 0.00/1.67M [00:00<?, ?B/s]
+tokenizer.json:   0%|          | 0.00/7.03M [00:00<?, ?B/s]
+config.json:   0%|          | 0.00/659 [00:00<?, ?B/s]
+tokenizer_config.json:   0%|          | 0.00/7.30k [00:00<?, ?B/s]
+vocab.json:   0%|          | 0.00/2.78M [00:00<?, ?B/s]
+merges.txt:   0%|          | 0.00/1.67M [00:00<?, ?B/s]
+tokenizer.json:   0%|          | 0.00/7.03M [00:00<?, ?B/s]
+model.safetensors: reconstructing file:   0%|          |  0.00B / 3.09GB        
+model.safetensors: downloading bytes:           |  0.00B            
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]
+generation_config.json:   0%|          | 0.00/242 [00:00<?, ?B/s]
+[ 2142.2s] loaded Qwen/Qwen2.5-1.5B-Instruct
+model.safetensors: reconstructing file:   0%|          |  0.00B /  988MB        
+model.safetensors: downloading bytes:           |  0.00B            
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]
+generation_config.json:   0%|          | 0.00/138 [00:00<?, ?B/s]
+[ 2163.0s] loaded Qwen/Qwen2.5-0.5B
+model.safetensors: reconstructing file:   0%|          |  0.00B /  988MB        
+model.safetensors: downloading bytes:           |  0.00B            
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]
+generation_config.json:   0%|          | 0.00/242 [00:00<?, ?B/s]
+[ 2204.0s] loaded Qwen/Qwen2.5-0.5B-Instruct
+model.safetensors: reconstructing file:   0%|          |  0.00B /  988MB        
+model.safetensors: downloading bytes:           |  0.00B            
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]
+generation_config.json:   0%|          | 0.00/243 [00:00<?, ?B/s]
+[ 2255.2s] loaded Qwen/Qwen2.5-Coder-0.5B-Instruct
+[ 2259.4s] qwen25 phase 1 prompt 0
+[ 2275.5s] qwen25 phase 1 prompt 5
+[ 2291.7s] qwen25 phase 1 prompt 10
+[ 2306.6s] qwen25 phase 1 prompt 15
+[ 2323.3s] qwen25 phase 1 prompt 20
+[ 2343.7s] qwen25 phase 1 prompt 25
+[ 2360.7s] qwen25 phase 1 prompt 30
+[ 2375.9s] qwen25 phase 1 prompt 35
+[ 2384.3s] qwen25 phase 1 prompt 40
+[ 2404.2s] qwen25 phase 1 prompt 45
+[ 2419.1s] qwen25 phase 1 prompt 50
+[ 2433.4s] qwen25 phase 1 prompt 55
+[ 2448.7s] qwen25 phase 1 prompt 60
+[ 2462.4s] qwen25 phase 1 prompt 65
+[ 2482.5s] qwen25 phase 1 prompt 70
+[ 2501.6s] qwen25 phase 1 prompt 75
+[ 2514.9s] qwen25 phase 1 prompt 80
+[ 2524.8s] qwen25 phase 1 prompt 85
+[ 2540.8s] qwen25 phase 1 prompt 90
+[ 2557.9s] qwen25 phase 1 prompt 95
+[ 2577.7s] qwen25 phase 1 prompt 100
+[ 2598.4s] qwen25 phase 1 prompt 105
+[ 2619.3s] qwen25 phase 1 prompt 110
+[ 2639.5s] qwen25 phase 1 prompt 115
+[ 2660.5s] qwen25 phase 1 prompt 120
+[ 2681.9s] qwen25 phase 1 prompt 125
+[ 2702.0s] qwen25 phase 1 prompt 130
+[ 2722.6s] qwen25 phase 1 prompt 135
+[ 2743.6s] qwen25 phase 1 prompt 140
+[ 2763.5s] qwen25 phase 1 prompt 145
+model.safetensors: reconstructing file:   0%|          |  0.00B / 3.09GB        
+model.safetensors: downloading bytes:           |  0.00B            
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]
+generation_config.json:   0%|          | 0.00/138 [00:00<?, ?B/s]
+[ 2936.4s] loaded Qwen/Qwen2.5-1.5B
+[ 2937.3s] qwen25 phase 2 0
+[ 2946.5s] qwen25 phase 2 25
+[ 2955.1s] qwen25 phase 2 50
+[ 2964.9s] qwen25 phase 2 75
+[ 2975.0s] qwen25 phase 2 100
+[ 2987.9s] qwen25 phase 2 125
+RESULT_JSON qwen25 {"m1": {"K2": {"drafters": {"Qwen2.5-0.5B-Instruct@T0.6": {"paper": 2.391190435092095, "repaired": 2.252059232832584, "n": 148}, "Qwen2.5-0.5B-Instruct@T1.0": {"paper": 2.4430658467207955, "repaired": 2.385089193552375, "n": 148}, "Qwen2.5-0.5B-Instruct@T1.4": {"paper": 2.2438924253648915, "repaired": 2.265414202402676, "n": 148}, "Qwen2.5-0.5B@T1.0": {"paper": 2.319877724315276, "repaired": 2.2849276094954267, "n": 148}, "Qwen2.5-Coder-0.5B-Instruct@T1.0": {"paper": 2.301735904915688, "repaired": 2.2375054306427047, "n": 148}}, "n_common": 148, "rank_paper": ["Qwen2.5-0.5B-Instruct@T1.0", "Qwen2.5-0.5B-Instruct@T0.6", "Qwen2.5-0.5B@T1.0", "Qwen2.5-Coder-0.5B-Instruct@T1.0", "Qwen2.5-0.5B-Instruct@T1.4"], "rank_repaired": ["Qwen2.5-0.5B-Instruct@T1.0", "Qwen2.5-0.5B@T1.0", "Qwen2.5-0.5B-Instruct@T1.4", "Qwen2.5-0.5B-Instruct@T0.6", "Qwen2.5-Coder-0.5B-Instruct@T1.0"], "boot_argmax_differs": 0.0, "boot_pair_reversal": {"Qwen2.5-0.5B-Instruct@T0.6|Qwen2.5-0.5B-Instruct@T1.0": 0.0, "Qwen2.5-0.5B-Instruct@T0.6|Qwen2.5-0.5B-Instruct@T1.4": 0.8615, "Qwen2.5-0.5B-Instruct@T0.6|Qwen2.5-0.5B@T1.0": 0.985, "Qwen2.5-0.5B-Instruct@T0.6|Qwen2.5-Coder-0.5B-Instruct@T1.0": 0.11, "Qwen2.5-0.5B-Instruct@T1.0|Qwen2.5-0.5B-Instruct@T1.4": 0.0, "Qwen2.5-0.5B-Instruct@T1.0|Qwen2.5-0.5B@T1.0": 0.0, "Qwen2.5-0.5B-Instruct@T1.0|Qwen2.5-Coder-0.5B-Instruct@T1.0": 0.0, "Qwen2.5-0.5B-Instruct@T1.4|Qwen2.5-0.5B@T1.0": 0.0195, "Qwen2.5-0.5B-Instruct@T1.4|Qwen2.5-Coder-0.5B-Instruct@T1.0": 0.9955, "Qwen2.5-0.5B@T1.0|Qwen2.5-Coder-0.5B-Instruct@T1.0": 0.0865}}, "K4": {"drafters": {"Qwen2.5-0.5B-Instruct@T0.6": {"paper": 3.292743714798921, "repaired": 3.011703238849755, "n": 145}, "Qwen2.5-0.5B-Instruct@T1.0": {"paper": 3.414889170254928, "repaired": 3.2969020545196726, "n": 145}, "Qwen2.5-0.5B-Instruct@T1.4": {"paper": 2.96850537868574, "repaired": 3.0246764297738875, "n": 145}, "Qwen2.5-0.5B@T1.0": {"paper": 3.176341295351204, "repaired": 3.105156316008508, "n": 145}, "Qwen2.5-Coder-0.5B-Instruct@T1.0": {"paper": 3.0878509531225466, "repaired": 2.957159892976035, "n": 145}}, "n_common": 145, "rank_paper": ["Qwen2.5-0.5B-Instruct@T1.0", "Qwen2.5-0.5B-Instruct@T0.6", "Qwen2.5-0.5B@T1.0", "Qwen2.5-Coder-0.5B-Instruct@T1.0", "Qwen2.5-0.5B-Instruct@T1.4"], "rank_repaired": ["Qwen2.5-0.5B-Instruct@T1.0", "Qwen2.5-0.5B@T1.0", "Qwen2.5-0.5B-Instruct@T1.4", "Qwen2.5-0.5B-Instruct@T0.6", "Qwen2.5-Coder-0.5B-Instruct@T1.0"], "boot_argmax_differs": 0.0, "boot_pair_reversal": {"Qwen2.5-0.5B-Instruct@T0.6|Qwen2.5-0.5B-Instruct@T1.0": 0.0, "Qwen2.5-0.5B-Instruct@T0.6|Qwen2.5-0.5B-Instruct@T1.4": 0.69, "Qwen2.5-0.5B-Instruct@T0.6|Qwen2.5-0.5B@T1.0": 0.999, "Qwen2.5-0.5B-Instruct@T0.6|Qwen2.5-Coder-0.5B-Instruct@T1.0": 0.0065, "Qwen2.5-0.5B-Instruct@T1.0|Qwen2.5-0.5B-Instruct@T1.4": 0.0, "Qwen2.5-0.5B-Instruct@T1.0|Qwen2.5-0.5B@T1.0": 0.0, "Qwen2.5-0.5B-Instruct@T1.0|Qwen2.5-Coder-0.5B-Instruct@T1.0": 0.0, "Qwen2.5-0.5B-Instruct@T1.4|Qwen2.5-0.5B@T1.0": 0.0, "Qwen2.5-0.5B-Instruct@T1.4|Qwen2.5-Coder-0.5B-Instruct@T1.0": 0.995, "Qwen2.5-0.5B@T1.0|Qwen2.5-Coder-0.5B-Instruct@T1.0": 0.0}}, "K8": {"drafters": {"Qwen2.5-0.5B-Instruct@T0.6": {"paper": 4.389603448174821, "repaired": 3.8817698749839016, "n": 143}, "Qwen2.5-0.5B-Instruct@T1.0": {"paper": 4.633828732302395, "repaired": 4.41131944889191, "n": 143}, "Qwen2.5-0.5B-Instruct@T1.4": {"paper": 3.762497736833677, "repaired": 3.8725102075924953, "n": 143}, "Qwen2.5-0.5B@T1.0": {"paper": 4.1514405778083985, "repaired": 4.02616665890902, "n": 143}, "Qwen2.5-Coder-0.5B-Instruct@T1.0": {"paper": 3.9999375627594187, "repaired": 3.776323365388664, "n": 143}}, "n_common": 143, "rank_paper": ["Qwen2.5-0.5B-Instruct@T1.0", "Qwen2.5-0.5B-Instruct@T0.6", "Qwen2.5-0.5B@T1.0", "Qwen2.5-Coder-0.5B-Instruct@T1.0", "Qwen2.5-0.5B-Instruct@T1.4"], "rank_repaired": ["Qwen2.5-0.5B-Instruct@T1.0", "Qwen2.5-0.5B@T1.0", "Qwen2.5-0.5B-Instruct@T0.6", "Qwen2.5-0.5B-Instruct@T1.4", "Qwen2.5-Coder-0.5B-Instruct@T1.0"], "boot_argmax_differs": 0.0, "boot_pair_reversal": {"Qwen2.5-0.5B-Instruct@T0.6|Qwen2.5-0.5B-Instruct@T1.0": 0.0, "Qwen2.5-0.5B-Instruct@T0.6|Qwen2.5-0.5B-Instruct@T1.4": 0.453, "Qwen2.5-0.5B-Instruct@T0.6|Qwen2.5-0.5B@T1.0": 0.985, "Qwen2.5-0.5B-Instruct@T0.6|Qwen2.5-Coder-0.5B-Instruct@T1.0": 0.0025, "Qwen2.5-0.5B-Instruct@T1.0|Qwen2.5-0.5B-Instruct@T1.4": 0.0, "Qwen2.5-0.5B-Instruct@T1.0|Qwen2.5-0.5B@T1.0": 0.0, "Qwen2.5-0.5B-Instruct@T1.0|Qwen2.5-Coder-0.5B-Instruct@T1.0": 0.0, "Qwen2.5-0.5B-Instruct@T1.4|Qwen2.5-0.5B@T1.0": 0.0, "Qwen2.5-0.5B-Instruct@T1.4|Qwen2.5-Coder-0.5B-Instruct@T1.0": 0.952, "Qwen2.5-0.5B@T1.0|Qwen2.5-Coder-0.5B-Instruct@T1.0": 0.0}}}, "m2": {"n_tokens": 12276, "tv_mean": 0.0443082807865441, "tv_median": 0.012667392631036358, "tv_p90": 0.11903546682300065, "tv_max": 0.9459344611949931, "ref_to_opt_mean": 0.13481449955480743, "ratio_of_means": 0.32866109307872354, "P_mass_minmax": [0.9999996603499599, 1.000001060444223]}, "m3_target": {"n_positions": 12276, "pairs": 49990, "discordant_frac": 0.05031006201240248, "lin_a": 0.9667927242296801, "lin_b": 0.23869989254305143, "lin_r2": 0.8752604795029244, "maxp_range_at_fixed_H": {"H[0.5,0.6)": {"n": 353, "maxp_min": 0.7310905456542969, "maxp_max": 0.9326372146606445}, "H[1.0,1.1)": {"n": 367, "maxp_min": 0.38063448667526245, "maxp_max": 0.8477861881256104}, "H[2.0,2.1)": {"n": 182, "maxp_min": 0.20578965544700623, "maxp_max": 0.708787202835083}}}, "n_prompts": 148, "config": {"target": "Qwen/Qwen2.5-1.5B-Instruct", "pool": [["Qwen/Qwen2.5-0.5B-Instruct", 0.6], ["Qwen/Qwen2.5-0.5B-Instruct", 1.0], ["Qwen/Qwen2.5-0.5B-Instruct", 1.4], ["Qwen/Qwen2.5-0.5B", 1.0], ["Qwen/Qwen2.5-Coder-0.5B-Instruct", 1.0]], "m2": ["Qwen/Qwen2.5-1.5B", "Qwen/Qwen2.5-0.5B", "Qwen/Qwen2.5-0.5B-Instruct"], "tpl": {}}, "seconds": 2998.0274741649628}
+[ 2998.7s] all done
+[colab] Stopping session 'run-<session-id>'...
+[colab] Session terminated.
+exit=0 gpu=T4

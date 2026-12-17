@@ -1,0 +1,5 @@
+arXiv export API (export.arxiv.org/api/query), retrieved once on 2026-11-19 Pacific by frame/build_ids.py.
+For each phrase P in: "speculative decoding", "speculative sampling", "speculative generation", "assisted generation"
+  search_query = (ti:"P" OR abs:"P") AND submittedDate:[202301010000 TO 202610312359]
+Union over phrases, deduplicated by arXiv id (version stripped). Category filter (primary or cross-list in cs.* or stat.ML)
+applied afterwards by frame/make_frame.py.

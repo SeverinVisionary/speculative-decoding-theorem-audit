@@ -1,0 +1,7 @@
+id	result	sol_literal	gem_literal	class	basis
+2505.20316	Thm 1 (monotonicity of the verified prefix)	FAILS-substantive	FAILS-substantive	misprint or index convention	both instances use the off-by-one between the 0-based slice and the position index; both charitable runs HOLDS
+2506.01979	Thm 1 (latency of parallel SD under rollback)	FAILS-substantive	FAILS-substantive	convention or reading	instances compare the printed two-slot window ratio with a long-run latency; the proof fixes the window reading
+2603.19610	Thm 1 (speedup ratio of ParallelVLM)	FAILS-substantive	FAILS-substantive	convention or reading	instances count the replacement token; the paper's accounting counts accepted drafts in post-verify mode
+2608.27514	Thm 1 (exactness vs Fast-dLLM)	FAILS-substantive	FAILS-substantive	convention or reading	instances rest on position ids of the copied branch or on the verifier rule, which the hypotheses leave open
+2510.02128	Thm 1 (chain of lower bounds on task-level speedup)	FAILS-substantive	FAILS-substantive	already classed: trivial gap	ledger verdict FAILS trivial-gap (domain of f_gamma); settled in the charitable runs
+2608.24411	Thm (Universal Exactness of ResiSpec)	FAILS-substantive	FAILS-substantive	already classed: reading-sensitive	outside the primary count by amendment A7 (fixed before any reader run); the readers also split on whether the proxy is fixed or depends on the rejection

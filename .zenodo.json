@@ -1,0 +1,19 @@
+{
+  "title": "Where speculative-decoding guarantees break: audit records",
+  "upload_type": "dataset",
+  "description": "<p>Records for the paper <em>Where Speculative-Decoding Guarantees Break</em>: the sampling frame and draw, the audit ledger of 60 speculative-decoding papers, exact witness scripts for the ten counted failures and for the failures outside the count, real-model runs, reader labels, and the code and citation screens. <code>reproduce.sh</code> reruns every CPU check and asserts the numbers the paper prints.</p><p>Code (files ending in .py or .sh) is licensed under the MIT License (LICENSE). Data and documentation, that is every other file, are licensed under CC BY 4.0 (LICENSE-DOCS). arXiv metadata and Semantic Scholar titles remain under their providers' terms.</p>",
+  "creators": [
+    {
+      "name": "Yang, Hanyu"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "speculative decoding",
+    "theorem audit",
+    "counterexamples",
+    "reproducibility"
+  ],
+  "version": "1.0",
+  "access_right": "open"
+}

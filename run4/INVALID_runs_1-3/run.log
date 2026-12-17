@@ -1,0 +1,130 @@
+== try T4
+[colab] Creating session 'run-<session-id>'...
+[colab] Session READY (run-<session-id>). Executing real_models.py...
+[   13.7s] GPU Tesla T4
+/usr/local/lib/python3.13/dist-packages/huggingface_hub/utils/_auth.py:138: UserWarning: 
+[line removed by the deposit build: Hugging Face credential lookup warning]
+[line removed by the deposit build: Hugging Face credential lookup warning]
+[line removed by the deposit build: Hugging Face credential lookup warning]
+[line removed by the deposit build: Hugging Face credential lookup warning]
+config.json:   0%|          | 0.00/660 [00:00<?, ?B/s]
+tokenizer_config.json:   0%|          | 0.00/7.30k [00:00<?, ?B/s]
+vocab.json:   0%|          | 0.00/2.78M [00:00<?, ?B/s]
+merges.txt:   0%|          | 0.00/1.67M [00:00<?, ?B/s]
+tokenizer.json:   0%|          | 0.00/7.03M [00:00<?, ?B/s]
+config.json:   0%|          | 0.00/684 [00:00<?, ?B/s]
+tokenizer_config.json:   0%|          | 0.00/7.23k [00:00<?, ?B/s]
+vocab.json:   0%|          | 0.00/2.78M [00:00<?, ?B/s]
+merges.txt:   0%|          | 0.00/1.67M [00:00<?, ?B/s]
+tokenizer.json:   0%|          | 0.00/7.03M [00:00<?, ?B/s]
+config.json:   0%|          | 0.00/659 [00:00<?, ?B/s]
+tokenizer_config.json:   0%|          | 0.00/7.30k [00:00<?, ?B/s]
+vocab.json:   0%|          | 0.00/2.78M [00:00<?, ?B/s]
+merges.txt:   0%|          | 0.00/1.67M [00:00<?, ?B/s]
+tokenizer.json:   0%|          | 0.00/7.03M [00:00<?, ?B/s]
+config.json:   0%|          | 0.00/681 [00:00<?, ?B/s]
+tokenizer_config.json:   0%|          | 0.00/7.23k [00:00<?, ?B/s]
+vocab.json:   0%|          | 0.00/2.78M [00:00<?, ?B/s]
+merges.txt:   0%|          | 0.00/1.67M [00:00<?, ?B/s]
+tokenizer.json:   0%|          | 0.00/7.03M [00:00<?, ?B/s]
+config.json:   0%|          | 0.00/659 [00:00<?, ?B/s]
+tokenizer_config.json:   0%|          | 0.00/7.30k [00:00<?, ?B/s]
+vocab.json:   0%|          | 0.00/2.78M [00:00<?, ?B/s]
+merges.txt:   0%|          | 0.00/1.67M [00:00<?, ?B/s]
+tokenizer.json:   0%|          | 0.00/7.03M [00:00<?, ?B/s]
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+model.safetensors: reconstructing file:   0%|          |  0.00B / 3.09GB        
+model.safetensors: downloading bytes:           |  0.00B            
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]
+generation_config.json:   0%|          | 0.00/242 [00:00<?, ?B/s]
+[   87.1s] loaded Qwen/Qwen2.5-1.5B-Instruct
+model.safetensors: reconstructing file:   0%|          |  0.00B /  988MB        
+model.safetensors: downloading bytes:           |  0.00B            
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]
+generation_config.json:   0%|          | 0.00/242 [00:00<?, ?B/s]
+[   96.9s] loaded Qwen/Qwen2.5-0.5B-Instruct
+model.safetensors: reconstructing file:   0%|          |  0.00B /  988MB        
+model.safetensors: downloading bytes:           |  0.00B            
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]
+generation_config.json:   0%|          | 0.00/138 [00:00<?, ?B/s]
+[  108.6s] loaded Qwen/Qwen2.5-0.5B
+model.safetensors: reconstructing file:   0%|          |  0.00B /  988MB        
+model.safetensors: downloading bytes:           |  0.00B            
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]
+generation_config.json:   0%|          | 0.00/243 [00:00<?, ?B/s]
+[  121.0s] loaded Qwen/Qwen2.5-Coder-0.5B-Instruct
+README.md:   0%|          | 0.00/7.47k [00:00<?, ?B/s]
+data/train-00000-of-00001-a09b74b3ef9c3b(…): reconstructing file:   0%|         
+|  0.00B / 24.2MB            
+data/train-00000-of-00001-a09b74b3ef9c3b(…): downloading bytes:           |  
+0.00B            
+Generating train split:   0%|          | 0/52002 [00:00<?, ? examples/s]
+README.md:   0%|          | 0.00/7.93k [00:00<?, ?B/s]
+main/train-00000-of-00001.parquet: reconstructing file:   0%|          |  0.00B 
+/ 2.31MB            
+main/train-00000-of-00001.parquet: downloading bytes:           |  0.00B        
+main/test-00000-of-00001.parquet: reconstructing file:   0%|          |  0.00B /
+419kB            
+main/test-00000-of-00001.parquet: downloading bytes:           |  0.00B         
+Generating train split:   0%|          | 0/7473 [00:00<?, ? examples/s]
+Generating test split:   0%|          | 0/1319 [00:00<?, ? examples/s]
+[  129.6s] phase 1 prompt 0
+[  139.0s] phase 1 prompt 5
+[  147.7s] phase 1 prompt 10
+[  163.8s] phase 1 prompt 15
+[  181.7s] phase 1 prompt 20
+[  200.9s] phase 1 prompt 25
+[  211.6s] phase 1 prompt 30
+[  228.8s] phase 1 prompt 35
+[  241.3s] phase 1 prompt 40
+[  261.9s] phase 1 prompt 45
+[  278.6s] phase 1 prompt 50
+[  290.0s] phase 1 prompt 55
+[  300.3s] phase 1 prompt 60
+[  317.6s] phase 1 prompt 65
+[  337.7s] phase 1 prompt 70
+[  358.3s] phase 1 prompt 75
+[  379.6s] phase 1 prompt 80
+[  401.1s] phase 1 prompt 85
+[  415.9s] phase 1 prompt 90
+[  435.1s] phase 1 prompt 95
+[  447.8s] phase 1 prompt 100
+[  465.8s] phase 1 prompt 105
+[  479.5s] phase 1 prompt 110
+[  498.3s] phase 1 prompt 115
+[  514.3s] phase 1 prompt 120
+[  526.8s] phase 1 prompt 125
+[  541.6s] phase 1 prompt 130
+[  555.6s] phase 1 prompt 135
+[  568.4s] phase 1 prompt 140
+[  587.7s] phase 1 prompt 145
+[  609.0s] phase 1 prompt 150
+[  630.6s] phase 1 prompt 155
+[  651.5s] phase 1 prompt 160
+[  672.9s] phase 1 prompt 165
+[  694.2s] phase 1 prompt 170
+[  715.0s] phase 1 prompt 175
+[  736.1s] phase 1 prompt 180
+[  758.0s] phase 1 prompt 185
+[  778.7s] phase 1 prompt 190
+[  800.4s] phase 1 prompt 195
+[  822.5s] phase 1 prompt 200
+[  844.1s] phase 1 prompt 205
+[  865.5s] phase 1 prompt 210
+[  886.8s] phase 1 prompt 215
+[  908.2s] phase 1 prompt 220
+[  929.5s] phase 1 prompt 225
+[  950.6s] phase 1 prompt 230
+[  971.8s] phase 1 prompt 235
+[  992.7s] phase 1 prompt 240
+[ 1014.1s] phase 1 prompt 245
+model.safetensors: reconstructing file:   0%|          |  0.00B / 3.09GB        
+model.safetensors: downloading bytes:           |  0.00B            
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]
+generation_config.json:   0%|          | 0.00/138 [00:00<?, ?B/s]
+[ 1118.2s] loaded Qwen/Qwen2.5-1.5B
+[ 1210.1s] phase 2 done 248
+RESULT_JSON {"K": 4, "G_max": 96, "n_prompts": 248, "n_rounds": 19761, "drafters": {"Qwen2.5-0.5B-Instruct@T0.6": {"paper_mean": 3.352260879276771, "repaired_mean": 3.008558929643609}, "Qwen2.5-0.5B-Instruct@T1.0": {"paper_mean": 3.459339731126386, "repaired_mean": 3.287602620836626}, "Qwen2.5-0.5B-Instruct@T1.4": {"paper_mean": 3.0210295577040047, "repaired_mean": 3.0421693878183946}, "Qwen2.5-0.5B@T1.0": {"paper_mean": 3.201693421611656, "repaired_mean": 3.10999476032274}, "Qwen2.5-Coder-0.5B-Instruct@T1.0": {"paper_mean": 3.1273224672491753, "repaired_mean": 2.950008764846879}}, "rank_paper": ["Qwen2.5-0.5B-Instruct@T1.0", "Qwen2.5-0.5B-Instruct@T0.6", "Qwen2.5-0.5B@T1.0", "Qwen2.5-Coder-0.5B-Instruct@T1.0", "Qwen2.5-0.5B-Instruct@T1.4"], "rank_repaired": ["Qwen2.5-0.5B-Instruct@T1.0", "Qwen2.5-0.5B@T1.0", "Qwen2.5-0.5B-Instruct@T1.4", "Qwen2.5-0.5B-Instruct@T0.6", "Qwen2.5-Coder-0.5B-Instruct@T1.0"], "boot_argmax_differs": 0.0, "boot_pair_reversal": {"Qwen2.5-0.5B-Instruct@T0.6|Qwen2.5-0.5B-Instruct@T1.0": 0.0, "Qwen2.5-0.5B-Instruct@T0.6|Qwen2.5-0.5B-Instruct@T1.4": 0.9445, "Qwen2.5-0.5B-Instruct@T0.6|Qwen2.5-0.5B@T1.0": 1.0, "Qwen2.5-0.5B-Instruct@T0.6|Qwen2.5-Coder-0.5B-Instruct@T1.0": 0.006, "Qwen2.5-0.5B-Instruct@T1.0|Qwen2.5-0.5B-Instruct@T1.4": 0.0, "Qwen2.5-0.5B-Instruct@T1.0|Qwen2.5-0.5B@T1.0": 0.0, "Qwen2.5-0.5B-Instruct@T1.0|Qwen2.5-Coder-0.5B-Instruct@T1.0": 0.0, "Qwen2.5-0.5B-Instruct@T1.4|Qwen2.5-0.5B@T1.0": 0.0, "Qwen2.5-0.5B-Instruct@T1.4|Qwen2.5-Coder-0.5B-Instruct@T1.0": 1.0, "Qwen2.5-0.5B@T1.0|Qwen2.5-Coder-0.5B-Instruct@T1.0": 0.0}, "m2": {"n_tokens": 20505, "tv_mean": 0.04411410381970531, "tv_median": 0.012193025680965643, "tv_p90": 0.11738686656577559, "tv_max": 0.9325191931109522, "ref_to_opt_mean": 0.13269548506817586, "ratio_of_means": 0.3324461551728042, "P_mass_minmax": [0.9999996440293459, 1.00000120617731]}, "models": {"target": "Qwen/Qwen2.5-1.5B-Instruct", "pool": [["Qwen/Qwen2.5-0.5B-Instruct", 0.6], ["Qwen/Qwen2.5-0.5B-Instruct", 1.0], ["Qwen/Qwen2.5-0.5B-Instruct", 1.4], ["Qwen/Qwen2.5-0.5B", 1.0], ["Qwen/Qwen2.5-Coder-0.5B-Instruct", 1.0]], "m2": ["Qwen/Qwen2.5-1.5B", "Qwen/Qwen2.5-0.5B", "Qwen/Qwen2.5-0.5B-Instruct"]}, "seconds": 1210.7405965328217}
+[colab] Stopping session 'run-<session-id>'...
+[colab] Session terminated.
+exit=0 gpu=T4

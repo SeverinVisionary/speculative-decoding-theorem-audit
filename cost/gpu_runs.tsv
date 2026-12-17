@@ -1,0 +1,5 @@
+run	script	gpu	minutes_to_last_result	status	used_for
+1	run4/INVALID_runs_1-3/real_models.py	T4	20.2	INVALID for 2510.20064 (repetition penalty); SSS figures reproduced by run 2	none in the paper
+2	sss/real_models_v2.py	T4	50.0	SSS and entropy figures valid; 2510.20064 Qwen2.5 rows INVALID	SSS distances, entropy fit R^2
+3	run4/INVALID_runs_1-3/real_models_v3.py	T4	26.9	R1c check that exposed the defect	the repetition-penalty finding
+4	run4/real_models_v4.py	T4	33.2	valid	run 4 bias and ranking

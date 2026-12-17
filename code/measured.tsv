@@ -1,0 +1,11 @@
+paper	result	failed_property	measured_in_the_paper_experiments
+2510.20064	Thm 3	unbiasedness of the accepted-length estimator	no: the estimate is never compared with the measured length
+2508.15044	Thm 1	SSS output law equals the RLHF optimum	no: only reward and speed are reported
+2601.11652	Thm 1	lower false-alarm rate implies less wasted draft	no: waste is not measured per predictor; only predictor on or off
+2604.15244	Thm 1	bound on the probability that no incorrect step is accepted	no: the quantities in the bound are not estimated
+2605.18817	Prop. 1	per-position TV bound with a 1/L factor	no: TV and the Lipschitz constant are not measured; residual size is
+2606.12370	Prop. 1	max probability is a decreasing function of entropy	no: only the linear fit is reported
+2506.03700	Lemma	every head factorises as E* T	no: one ablation against a full head, one model, one task
+2407.09722	Thm 3.5	bound on the perplexity ratio to the exact decoder	no: the method's perplexity is measured, the ratio is not
+2509.11628	Thm 1	prediction error of order (k/N)^(m+1)	no: the relative error is thresholded at run time; its rate in k/N is not measured
+2501.19324	Prop. 2.3	optimality of the threshold delta_gamma	no: experiments use a fixed threshold of 0.7

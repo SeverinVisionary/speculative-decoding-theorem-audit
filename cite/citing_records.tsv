@@ -1,0 +1,233 @@
+cited	citing_arxiv	year	citing_title	n_contexts	n_guarantee_contexts	n_uses_result
+2407.09722		2026	From Empowerment to Vulnerability: The Computation–Energy Paradox of AI-Enabled Power-Transport Systems	0	0	0
+2407.09722		2026	Hybrid Speculative Decoding in RAG: When Do the Pros Outweigh the Cons?	2	0	0
+2407.09722		2025	Mitigating Sequential Dependencies: A Survey of Algorithms and Systems for Generation-Refinement Frameworks in Autoregressive Models	3	0	0
+2407.09722		2025	SPEC-RL: Accelerating On-Policy Reinforcement Learning via Speculative Rollouts	0	0	0
+2407.09722			Speculative Decoding and Beyond: An In-Depth Review of Techniques	2	0	0
+2407.09722		2026	Task-Adaptive Speculative Decoding for Efficient LLM Inference	0	0	0
+2407.09722		2026	Towards Optimal Speculative Decoding: A Comprehensive Survey on Optimizations and Future Directions	0	0	0
+2407.09722	2502.01662	2025	Fast Large Language Model Collaborative Decoding via Speculation	0	0	0
+2407.09722	2502.18890	2025	From Hours to Minutes: Lossless Acceleration of Ultra Long Sequence Generation up to 100K Tokens	2	0	0
+2407.09722	2502.19732	2025	Speculative Decoding and Beyond: An In-Depth Survey of Techniques	2	0	0
+2407.09722	2505.14969	2025	STree: Speculative Tree Decoding for Hybrid State-Space Models	3	0	0
+2407.09722	2505.18629	2025	Think Before You Accept: Semantic Reflective Verification for Faster Speculative Decoding	1	0	0
+2407.09722	2506.03700	2025	AdaDecode: Accelerating LLM Decoding with Adaptive Layer Parallelism	1	0	0
+2407.09722	2509.23232	2025	SPEC-RL: Accelerating On-Policy Reinforcement Learning with Speculative Rollouts	0	0	0
+2407.09722	2601.05724	2026	Overcoming Joint Intractability with Lossless Hierarchical Speculative Decoding	3	0	0
+2407.09722	2603.08899	2026	ConFu: Contemplate the Future for Better Speculative Sampling	2	0	0
+2407.09722	2607.21804	2026	Adversarial Prompts for Acceptance Collapse in Speculative Decoding	0	0	0
+2407.09722	2610.09060	2026	AI Data Centers Meet Electrical Grids: A Review of Power Challenges and Coordinated Solutions	1	0	0
+2501.19324		2025	A Comprehensive Survey on Learning from Rewards for Large Language Models: Reward Models and Learning Strategies	2	0	0
+2501.19324		2026	Branch Later, Compute Less, Think Better: Adaptive Depth Parallelism for Efficient Parallel Prefix-Tuning	1	0	0
+2501.19324		2025	Can We Steer Reasoning Direction by Thinking Intervention?	2	0	0
+2501.19324		2026	CriticRouter: Criticality-aware Step Router for Small-Large Collaborative Reasoning	4	0	0
+2501.19324		2025	Double Phase Decaying Reasoning: Phase-Aware RL for Accuracy–Token Efficiency	1	0	0
+2501.19324		2026	Is Your Model Thinking or Just Stagnating? PUMA: Diagnosing Reasoning Pathology via Phase-Momentum Alignment	1	0	0
+2501.19324		2025	Reinforce-Ada: An Adaptive Sampling Framework for Reinforce-Style LLM Training	3	0	0
+2501.19324			SPECS : F ASTER T EST -T IME S CALING THROUGH S PECULATIVE D RAFTS AND D YNAMIC S WITCHING	8	0	0
+2501.19324		2025	Sailing AI by the Stars: A Survey of Learning from Rewards in Post-Training and Test-Time Scaling of Large Language Models	1	0	0
+2501.19324	2502.14333	2025	A Survey on Feedback-based Multi-step Reasoning for Large Language Models on Mathematics	3	0	0
+2501.19324	2502.17421	2025	LongSpec: Long-Context Lossless Speculative Decoding with Efficient Drafting and Verification	1	0	0
+2501.19324	2503.16419	2025	Stop Overthinking: A Survey on Efficient Reasoning for Large Language Models	2	0	0
+2501.19324	2503.23077	2025	Efficient Inference for Large Reasoning Models: A Survey	1	0	0
+2501.19324	2503.24377	2025	Harnessing the Reasoning Economy: A Survey of Efficient Reasoning for Large Language Models	1	0	0
+2501.19324	2504.04104	2025	SpecPipe: Accelerating Pipeline Parallelism-based LLM Inference with Speculative Decoding	1	0	0
+2501.19324	2504.09858	2025	Reasoning Models Can Be Effective Without Thinking	0	0	0
+2501.19324	2504.10368	2025	Exploring the System 1 Thinking Capability of Large Reasoning Models	0	0	0
+2501.19324	2504.10903	2025	Efficient Reasoning Models: A Survey	2	0	0
+2501.19324	2504.12328	2025	A Comprehensive Survey of Reward Models: Taxonomy, Applications, Challenges, and Future	2	0	0
+2501.19324	2504.12329	2025	Speculative Thinking: Enhancing Small-Model Reasoning with Large Model Guidance at Inference Time	1	0	0
+2501.19324	2504.15895	2025	Dynamic Early Exit in Reasoning Models	1	0	0
+2501.19324	2505.02686	2025	Sailing by the Stars: A Survey on Reward Models and Learning Strategies for Learning from Rewards	1	0	0
+2501.19324	2505.05315	2025	Scalable Chain of Thoughts via Elastic Reasoning	2	0	0
+2501.19324	2505.07686	2025	S-GRPO: Early Exit via Reinforcement Learning in Reasoning Models	1	0	0
+2501.19324	2505.12992	2025	Fractured Chain-of-Thought Reasoning	2	0	0
+2501.19324	2505.13379	2025	Thinkless: LLM Learns When to Think	2	0	0
+2501.19324	2505.14604	2025	Let LRMs Break Free from Overthinking via Self-Braking Tuning	1	0	0
+2501.19324	2505.15400	2025	When to Continue Thinking: Adaptive Thinking Mode Switching for Efficient Reasoning	1	0	0
+2501.19324	2505.15436	2025	Adaptive Chain-of-Focus Reasoning via Dynamic Visual Search and Zooming for Efficient VLMs	1	0	0
+2501.19324	2505.17941	2025	VeriThinker: Learning to Verify Makes Reasoning Model Efficient	1	0	0
+2501.19324	2505.18629	2025	Think Before You Accept: Semantic Reflective Verification for Faster Speculative Decoding	2	0	0
+2501.19324	2505.21600	2025	R2R: Efficiently Navigating Divergent Reasoning Paths with Small-Large Model Token Routing	0	0	0
+2501.19324	2505.24863	2025	AlphaOne: Reasoning Models Thinking Slow and Fast at Test Time	1	0	0
+2501.19324	2506.04118	2025	Guided Speculative Inference for Efficient Test-Time Alignment of LLMs	9	0	0
+2501.19324	2506.04708	2025	Accelerated Test-Time Scaling with Model-Free Speculative Sampling	3	0	0
+2501.19324	2506.06998	2025	What makes Reasoning Models Different? Follow the Reasoning Leader for Efficient Decoding	2	0	0
+2501.19324	2506.07104	2025	How Far Are We from Optimal Reasoning Efficiency?	1	0	0
+2501.19324	2506.08343	2025	"Wait, We Don't Need to ""Wait""! Removing Thinking Tokens Improves Reasoning Efficiency"	2	0	0
+2501.19324	2506.10716	2025	PREMISE: Scalable and Strategic Prompt Optimization for Efficient Mathematical Reasoning in Large Models	2	0	0
+2501.19324	2506.12353	2025	Efficient Reasoning Through Suppression of Self-Affirmation Reflections in Large Reasoning Models	1	0	0
+2501.19324	2506.14794	2025	Assembly of Experts: Linear-time construction of the Chimera LLM variants with emergent and adaptable behaviors	1	0	0
+2501.19324	2506.15733	2025	SPECS: Faster Test-Time Scaling through Speculative Drafts	1	0	0
+2501.19324	2506.20160	2025	AALC: Large Language Model Efficient Reasoning via Adaptive Accuracy-Length Control	1	0	0
+2501.19324	2506.22058	2025	Lost at the Beginning of Reasoning	1	0	0
+2501.19324	2507.02663	2025	Think How to Think: Mitigating Overthinking with Autonomous Difficulty Cognition in Large Reasoning Models	2	0	0
+2501.19324	2507.06087	2025	CoRE: Enhancing Metacognition with Label-free Self-evaluation in LRMs	1	0	0
+2501.19324	2507.13158	2025	Inverse Reinforcement Learning Meets Large Language Model Post-Training: Basics, Advances, and Opportunities	1	0	0
+2501.19324	2507.16731	2025	Collaborative Inference and Learning between Edge SLMs and Cloud LLMs: A Survey of Algorithms, Execution, and Open Challenges	1	0	0
+2501.19324	2507.17307	2025	R-Stitch: Dynamic Trajectory Stitching for Efficient Reasoning	0	0	0
+2501.19324	2508.02120	2025	Don't Overthink It: A Survey of Efficient R1-style Large Reasoning Models	6	0	0
+2501.19324	2508.03363	2025	Thinking with Nothinking Calibration: A New In-Context Learning Paradigm in Reasoning Large Language Models	1	0	0
+2501.19324	2508.10164	2025	Pruning Long Chain-of-Thought of Large Reasoning Models via Small-Scale Preference Optimization	0	0	0
+2501.19324	2508.15044	2025	Reward-Shifted Speculative Sampling Is An Efficient Test-Time Weak-to-Strong Aligner	5	0	0
+2501.19324	2508.16251	2025	A QoE-Driven Personalized Incentive Mechanism Design for AIGC Services in Resource-Constrained Edge Networks	1	0	0
+2501.19324	2508.18588	2025	History Rhymes: Accelerating LLM Reinforcement Learning with RhymeRL	0	0	0
+2501.19324	2509.00195	2025	FastTTS: Accelerating Test-Time Scaling for Edge LLM Reasoning	0	0	0
+2501.19324	2509.06174	2025	From Long to Short: LLMs Excel at Trimming Own Reasoning Chains	1	0	0
+2501.19324	2509.06631	2025	Guided Decoding and Its Critical Role in Retrieval-Augmented Generation	1	0	0
+2501.19324	2509.20368	2025	LATTS: Locally Adaptive Test-Time Scaling	1	0	0
+2501.19324	2509.23324	2025	Scaling LLM Test-Time Compute with Mobile NPU on Smartphones	1	0	0
+2501.19324	2510.01167	2025	Simultaneous Multi-objective Alignment Across Verifiable and Non-verifiable Rewards	2	0	0
+2501.19324	2510.01925	2025	Enhancing large language model reasoning with reward models: an analytical survey	2	0	0
+2501.19324	2510.06052	2025	MixReasoning: Switching Modes to Think	1	0	0
+2501.19324	2510.07974	2025	Active Confusion Expression in Large Language Models: Leveraging World Models toward Better Social Reasoning	1	0	0
+2501.19324	2510.09354	2025	Logit Arithmetic Elicits Long Reasoning Capabilities Without Training	2	0	0
+2501.19324	2510.09535	2025	Mitigating Overthinking through Reasoning Shaping	1	0	0
+2501.19324	2510.10293	2025	MatryoshkaThinking: Recursive Test-Time Scaling Enables Efficient Reasoning	0	0	0
+2501.19324	2510.17238	2025	StreamingThinker: Large Language Models Can Think While Reading	2	0	0
+2501.19324	2510.18982	2025	Test-time Verification via Optimal Transport: Coverage, ROC, & Sub-optimality	1	0	0
+2501.19324	2510.20812	2025	Small Drafts, Big Verdict: Information-Intensive Visual Reasoning via Speculation	2	0	0
+2501.19324	2511.00351	2025	Reject Only Critical Tokens: Pivot-Aware Speculative Decoding	1	0	0
+2501.19324	2511.06190	2025	Confidence-Guided Stepwise Model Routing for Cost-Efficient Reasoning	5	0	0
+2501.19324	2511.16665	2025	Taming the Long-Tail: Efficient Reasoning RL Training with Adaptive Drafter	0	0	0
+2501.19324	2512.05033	2025	Arbitrage: Efficient Reasoning via Advantage-Aware Speculation	4	0	0
+2501.19324	2512.23765	2025	Entropy-Aware Token Rejection for Improving Speculative Decoding	11	0	0
+2501.19324	2601.05110	2026	GlimpRouter: Efficient Collaborative Inference by Glimpsing One Token of Thoughts	5	0	0
+2501.19324	2601.10245	2026	TRIM: Hybrid Inference via Targeted Stepwise Routing in Multi-Step Reasoning Tasks	2	0	0
+2501.19324	2601.11340	2026	Neural Chain-of-Thought Search: Searching the Optimal Reasoning Path to Enhance Large Language Models	2	0	0
+2501.19324	2602.00425	2026	Segment-Level Attribution for Selective Learning of Long Reasoning Traces	1	0	0
+2501.19324	2602.03143	2026	Self-Hinting Language Models Enhance Reinforcement Learning	1	0	0
+2501.19324	2602.03708	2026	Beyond Tokens: Semantic-Aware Speculative Decoding for Efficient Inference by Probing Internal States	2	0	0
+2501.19324	2602.06527	2026	HyPER: Bridging Exploration and Exploitation for Scalable LLM Reasoning with Hypothesis Path Expansion and Reduction	0	0	0
+2501.19324	2602.08354	2026	Does Your Reasoning Model Implicitly Know When to Stop Thinking?	1	0	0
+2501.19324	2602.12113	2026	Stop Unnecessary Reflection: Training LRMs for Efficient Reasoning with Adaptive Reflection and Length Coordinated Penalty	2	0	0
+2501.19324	2602.18447	2026	ConfSpec: Efficient Step-Level Speculative Reasoning via Confidence-Gated Verification	4	0	0
+2501.19324	2602.22871	2026	Test-Time Scaling with Diffusion Language Models via Reward-Guided Stitching	0	0	0
+2501.19324	2603.06797	2026	Best-of-Tails: Bridging Optimism and Pessimism in Inference-Time Alignment	1	0	0
+2501.19324	2604.02967	2026	FoE: Forest of Errors Makes the First Solution the Best in Large Reasoning Models	0	0	0
+2501.19324	2604.04987	2026	Cactus: Accelerating Auto-Regressive Decoding with Constrained Acceptance Speculative Sampling	1	0	0
+2501.19324	2604.05417	2026	Multi-Drafter Speculative Decoding with Alignment Feedback	1	0	0
+2501.19324	2604.14528	2026	Dissecting Failure Dynamics in Large Language Model Reasoning	2	0	0
+2501.19324	2604.14612	2026	ConfLayers: Adaptive Confidence-based Layer Skipping for Self-Speculative Decoding	2	0	0
+2501.19324	2604.15244	2026	From Tokens to Steps: Verification-Aware Speculative Decoding for Efficient Multi-Step Reasoning	4	0	0
+2501.19324	2604.17397	2026	Speculative Decoding for Autoregressive Video Generation	1	0	0
+2501.19324	2605.04078	2026	Validity-Calibrated Reasoning Distillation	1	0	0
+2501.19324	2605.06116	2026	Policy-Guided Stepwise Model Routing for Cost-Effective Reasoning	13	0	0
+2501.19324	2605.10195	2026	Breaking the Reward Barrier: Accelerating Tree-of-Thought Reasoning via Speculative Exploration	1	0	0
+2501.19324	2605.14098	2026	Pause and Reflect: Conformal Aggregation for Chain-of-Thought Reasoning	1	0	0
+2501.19324	2605.14746	2026	Selective Safety Steering via Value-Filtered Decoding	0	0	0
+2501.19324	2605.14978	2026	Performance-Driven Policy Optimization for Speculative Decoding with Adaptive Windowing	1	0	0
+2501.19324	2605.24793	2026	Beyond the Target: From Imitation to Collaboration in Speculative Decoding	1	0	0
+2501.19324	2605.26444	2026	NanoSpec: Accelerating Speculative Decoding using Minimalist In-Context Vocabularies	1	0	0
+2501.19324	2605.29310	2026	Rubric-Guided Process Reward for Stepwise Model Routing	4	0	0
+2501.19324	2605.29319	2026	Rethinking Stepwise Model Routing: A Cost-Efficient Table Reasoning Perspective	6	0	0
+2501.19324	2606.01682	2026	Off-the-Shelf LLMs as Process Scorers: Training-Free Alternative to PRMs for Mathematical Reasoning	2	0	0
+2501.19324	2606.02011	2026	Extreme Low-Bit Inference in Reasoning Models: Failure Modes and Targeted Recovery	0	0	0
+2501.19324	2606.03503	2026	ThoughtFold: Folding Reasoning Chains via Introspective Preference Learning	1	0	0
+2501.19324	2606.10403	2026	KCSAT-ML: Probing Reasoning Models with Nationwide-Cohort Human Difficulty	1	0	0
+2501.19324	2606.15070	2026	Stop When Further Reasoning Won't Help: Attention-State Adaptive Generation in Reasoning Models	1	0	0
+2501.19324	2606.25354	2026	Efficient and Trainable Language Model Test-Time Scaling via Local Branch Routing	1	0	0
+2501.19324	2606.30217	2026	Before Thinking, Learn to Decide: Proactive Routing for Efficient Visual Reasoning	1	0	0
+2501.19324	2607.14277	2026	Multi-Head Latent Control: A Unified Interface for LLM Agent Decision Making	2	0	0
+2501.19324	2607.18244	2026	Accelerating Heterogeneous Agent Collaboration in Dynamic Edge Networks	4	0	0
+2501.19324	2608.06819	2026	FutureBridge: Token Selection Beyond Local Preference in Collaborative Decoding	1	0	0
+2501.19324	2608.14655	2026	Diagnosing and Mitigating Perception-Decision Misalignment in Omni-LLMs via Modality Subspace Activation	1	0	0
+2501.19324	2608.24338	2026	Selective Regenerative Decoding: Trajectory-Level Intervention for Inference-Time Reasoning	5	0	0
+2501.19324	2609.04773	2026	Persistent Teacher Anchoring for Tool-Using Agents	5	0	0
+2501.19324	2609.04947	2026	MCPO: Modality-Contrastive Preference Optimization for Multimodal Chain-of-Thought Compression	1	0	0
+2501.19324	2609.14708	2026	Lightning Weave: Improving the Accuracy-Efficiency Frontier of Reasoning Models through Capability Composition	1	0	0
+2501.19324	2609.21899	2026	ExpBoN: Exponential-Noise Best-of-n for Efficient Test-Time LLM Alignment	0	0	0
+2501.19324	2609.28717	2026	HeteroReason: Heterogeneous FPGA-GPU Acceleration for Disaggregated Speculative Reasoning	6	0	0
+2501.19324	2609.36202	2026	FastGuide: Accelerating Reward Guidance for Diffusion Large Language Models	1	0	0
+2501.19324	2609.37304	2026	MetaCtrl: Your Large Language Models Can Reason Better and More Concisely with a Metacognitive Controller	4	0	0
+2501.19324	2610.24287	2026	SteerSearch: Interactive Search Reasoning with Mid-Response Steering	0	0	0
+2501.19324	2610.33368	2026	Multiple Importance Sampling for Guided Speculative Inference	0	0	0
+2501.19324	2610.35282	2026	Satellite Intelligence: Distributed Training, Collaborative Inference,and LLM Adaptation in LEO Constellation	2	0	0
+2501.19324	2611.11901	2026	Adaptive Entropy-Sparing for Efficient Reasoning	2	0	0
+2501.19324	2611.17320	2026	Learning When Diffusion Language Models Should Regenerate	1	0	0
+2501.19324	2611.24846	2026	Atomic MathReasoner: Instance-Level Composition of Atomic Reasoning Skills for Mathematical LLMs	3	0	0
+2506.03700	2510.01336	2025	HiSpec: Hierarchical Speculative Decoding for LLMs	0	0	0
+2506.03700	2510.01394	2025	Optimal Stopping vs Best-of-N for Inference Time Optimization	0	0	0
+2506.03700	2510.22099	2025	Generalization or Memorization: Dynamic Decoding for Mode Steering	1	0	0
+2506.03700	2604.12247	2026	SpecBound: Adaptive Bounded Self-Speculation with Layer-wise Confidence Calibration	5	0	0
+2506.03700	2606.29223	2026	Depth Exploration for LLM Decoding	4	0	0
+2506.03700	2609.09662	2026	PELM: Power Efficient On-Device LLM Inference with Speculative Decoding and Dynamic Voltage Frequency Scaling	4	0	0
+2506.03700	2609.29848	2026	Encoded but Not Decoded: Layer-Localized Evidence for a Three-Level Gap in LLM Syntax	1	0	0
+2508.15044	2510.15191	2025	Structure-R1: Dynamically Leveraging Structural Knowledge in LLM Reasoning through Reinforcement Learning	0	0	0
+2508.15044	2512.23765	2025	Entropy-Aware Token Rejection for Improving Speculative Decoding	1	0	0
+2508.15044	2603.16219	2026	SpecSteer: Synergizing Local Context and Global Reasoning for Efficient Personalized Generation	1	0	0
+2508.15044	2604.16146	2026	On the Rejection Criterion for Proxy-based Test-time Alignment	2	0	0
+2509.11628		2026	Inference-Time Pointwise Velocity for Diffusion Acceleration	0	0	0
+2509.11628		2026	SoftCap: Soft-Budget Control for Diffusion Transformer Acceleration	1	0	0
+2509.11628	2412.18911	2024	Rethinking Token-Wise Feature Caching: Accelerating Diffusion Transformers With Dual Feature Caching	2	0	0
+2509.11628	2503.06923	2025	From Reusing to Forecasting: Accelerating Diffusion Models With Taylorseers	1	0	0
+2509.11628	2506.15682	2025	Evolutionary Caching to Accelerate Your Off-the-Shelf Diffusion Model	0	0	0
+2509.11628	2510.08669	2025	FreqCa: Accelerating Diffusion Models via Frequency-Aware Caching	1	0	0
+2509.11628	2510.19755	2025	A Survey on Cache Methods in Diffusion Models: Toward Efficient Multi-Modal Generation	1	0	0
+2509.11628	2510.25590	2025	RegionE: Adaptive Region-Aware Generation for Efficient Image Editing	12	0	0
+2509.11628	2511.08416	2025	Generative AI Meets 6G and Beyond: Diffusion Models for Semantic Communications	0	0	0
+2509.11628	2511.11031	2025	Accelerating Controllable Generation via Hybrid-grained Cache	0	0	0
+2509.11628	2511.20390	2025	FREE: Uncertainty-Aware Autoregression for Parallel Diffusion Transformers	2	0	0
+2509.11628	2512.15773	2025	TS-DP: Reinforcement Speculative Decoding For Temporal Adaptive Diffusion Policy Acceleration	1	0	0
+2509.11628	2602.05449	2026	DisCa: Accelerating Video Diffusion Transformers with Distillation-Compatible Learnable Feature Caching	2	0	0
+2509.11628	2602.18993	2026	SeaCache: Spectral-Evolution-Aware Cache for Accelerating Diffusion Models	2	0	0
+2509.11628	2602.20497	2026	LESA: Learnable Stage-Aware Predictors for Diffusion Model Acceleration	3	0	0
+2509.11628	2602.22654	2026	Denoising as Path Planning: Training-Free Acceleration of Diffusion Models with DPCache	2	0	0
+2509.11628	2603.01623	2026	Adaptive Spectral Feature Forecasting for Diffusion Sampling Acceleration	1	0	0
+2509.11628	2603.03792	2026	TAP: A Token-Adaptive Predictor Framework for Training-Free Diffusion Acceleration	5	0	0
+2509.11628	2604.02979	2026	Not All Frames Deserve Full Computation: Accelerating Autoregressive Video Generation via Selective Computation and Predictive Extrapolation	0	0	0
+2509.11628	2604.03674	2026	DiffSparse: Accelerating Diffusion Transformers with Learned Token Sparsity	1	0	0
+2509.11628	2604.14561	2026	CoCoDiff: Optimizing Collective Communications for Distributed Diffusion Transformer Inference Under Ulysses Sequence Parallelism	2	0	0
+2509.11628	2604.26365	2026	Beyond Fixed Formulas: Data-Driven Linear Predictor for Efficient Diffusion Models	1	0	0
+2509.11628	2605.01725	2026	Motion-Aware Caching for Efficient Autoregressive Video Generation	1	0	0
+2509.11628	2605.26632	2026	RT-Lynx: Putting GEMM Sparsity in the Right Place for Diffusion Models	1	0	0
+2509.11628	2605.27075	2026	BeCARE: Budgeted Cache Refresh for Diffusion Transformer Acceleration	4	0	0
+2509.11628	2606.26769	2026	ResilPhase: Plug-and-Play Phase Mapping and Noise-Resilient Macro-Trajectory Extrapolation for Diffusion Acceleration	4	0	0
+2509.11628	2606.30849	2026	SyncCache: Exploiting Asymmetric Dynamics for Fast Audio-Driven Portrait Animation	2	0	0
+2509.11628	2606.31026	2026	OTCache: Optimal Transport for Geometry-Aware Caching in Diffusion Models	1	0	0
+2509.11628	2607.29398	2026	OnlineCache: Learning Dynamic Caching Policies with Error Correction for Efficient Diffusion Inference	1	0	0
+2509.11628	2608.02474	2026	EchoCache: Energy-Guided Cross-Modal Caching for Efficient Audio-Driven Video Generation	0	0	0
+2509.11628	2608.07572	2026	BRACE: Taming Sharp Irregularities via Barycentric Rational Forecasting for Fast Diffusion Transformers Inference	0	0	0
+2509.11628	2608.17973	2026	LinCa: Accelerating Diffusion Models via Learnable Decomposed Feature Caching	1	0	0
+2509.11628	2608.17995	2026	AViTS: Adaptive Spatiotemporal Token Selection for Efficient Dynamic-Resolution Generation	1	0	0
+2509.11628	2609.05981	2026	Accelerating Diffusion Transformers with Gaussian Process Rectified Feature Cache	2	0	0
+2509.11628	2609.32420	2026	Carnator: Fast Text-to-Video Generation with Generation-Native Compatibility-Guided Cross-Request Reuse	2	0	0
+2509.11628	2609.33202	2026	ReAL: Accelerating Flow Matching through Segment Advancement with Shared Lookahead	1	0	0
+2509.11628	2609.33723	2026	GeoShrink: Accelerating Diffusion Transformers with Two Lines of Code	3	0	0
+2509.11628	2610.05254	2026	Hybrid-Basis Feature Forecasting for Diffusion Sampling Acceleration	1	0	0
+2509.11628	2610.16448	2026	Tikhonov-Stabilized Bezier Representation Forecasting for Training-free Diffusion Acceleration	4	0	0
+2509.11628	2610.22369	2026	SoftCache: Adaptive Step Size Caching for Diffusion Transformers	15	0	0
+2509.11628	2610.26025	2026	TamedFlow: Trajectory-Aware Distillation for Teacher-Assisted Diffusion Sampling	0	0	0
+2509.11628	2611.01846	2026	Z-Cache: Accelerating Diffusion Transformers via Self-Reflection	3	0	0
+2509.11628	2611.10340	2026	IdealCache: Rethinking Cache Scheduling in Diffusion Transformers via Ideal Trajectories	0	0	0
+2509.11628	2611.25382	2026	Text Lives in the Guidance: Preventing Silent Text Rewriting in Cached Diffusion Transformers	2	0	0
+2509.11628	2611.25413	2026	WAMotor: Accelerating World Action Models via Speculative Inference under Dual Nonuniform Denoising Dynamics	2	0	0
+2509.11628	2611.29029	2026	T2ISpec: Benchmarking Speculative Decoding for Text-to-Image Generation	2	0	0
+2510.20064	2512.20573	2025	Fail Fast, Win Big: Rethinking the Drafting Strategy in Speculative Decoding via Diffusion LLMs	3	0	0
+2510.20064	2601.12945	2026	A Component-Based Survey of Interactions between Large Language Models and Multi-Armed Bandits	3	0	0
+2510.20064	2606.07710	2026	WhiFlash: Accelerating Speculative Decoding with Token-Level Cross-Paradigm Routing	2	0	0
+2510.20064	2607.05147	2026	DSpark: Confidence-Scheduled Speculative Decoding with Semi-Autoregressive Generation	0	0	0
+2510.20064	2608.10362	2026	MemSpec: Memory-Aware Runtime for Adaptive Draft Scheduling in Speculative Decoding on Edge Devices	3	0	0
+2510.20064	2610.18735	2026	SP$^2$ec: Adaptive Self-Speculative Decoding for Vision-Language Models	3	1	0
+2510.20064	2610.28619	2026	Adaptive Multi-Token Prediction: How far should we go?	2	2	0
+2601.11652		2026	Distributed Edge Inference for LLMs and DNNs: An Assessment of Optimization Techniques, Coverage Gaps, and Research Directions	1	0	0
+2601.11652	2608.04974	2026	AsymSpec: Efficient Cloud-Edge Speculative Decoding over Asymmetric Networks	2	0	0
+2601.11652	2609.29364	2026	NebulaSD: Many-for-Many Speculative Decoding	2	0	0
+2601.11652	2611.18963	2026	SpecRelay: Amortize or Avoid the Round Trip in Edge-Cloud Speculative Decoding	0	0	0
+2601.11652	2611.30455	2026	CGSpec: Consistency-Guided Speculative Decoding with Overlap-Aware Verification Scheduling for Edge-Cloud Inference	1	0	0
+2604.15244	2512.23765	2025	Entropy-Aware Token Rejection for Improving Speculative Decoding	0	0	0
+2606.12370	2607.14647	2026	D-cut: Adaptive Verification Depth Pruning for Batched Speculative Decoding	0	0	0
+2606.12370	2607.25852	2026	AngelSpec: Towards Real-World High Performance Inference with Speculative Decoding	0	0	0
+2606.12370	2608.04505	2026	K-EXAONE 2.0 Technical Report	1	0	0
+2606.12370	2608.22788	2026	TailSieve: Partial-Rollout-Guided Tail Routing for LLM Rollouts	3	0	0
+2606.12370	2609.07108	2026	Online Draft Co-Training for Speculative Decoding in Large-Scale, Long-Context RL Post-Training	0	0	0
+2606.12370	2609.16648	2026	GrowMTP: Can RL Grow Its Own Draft Head?	2	0	0
+2606.12370	2609.24150	2026	Acceptance-Aware Draft Model Training for Speculative Decoding	0	0	0
+2606.12370	2609.33652	2026	Tsubame: Tree Replay for Diffusion-Based Speculative Decoding	0	0	0
+2606.12370	2610.10411	2026	Training Parallel Speculative Draft Models by Directly Minimizing Expected Decoding Rounds	2	0	0
+2606.12370	2610.24766	2026	ECHO: Efficient Causal Self-Recursion Beyond Auxiliary Multi-Token Prediction	1	0	0
+2606.12370	2610.28355	2026	Beyond the Point Mass: Acceptance-Derived Weights and Distributional Losses for Speculative Decoding	2	0	0
+2606.12370	2610.38331	2026	Multi-Token Prediction Done Right	2	0	0
+2606.12370	2611.02846	2026	SpecOPD: Branch-Parallel On-Policy Distillation for Speculative Decoding	6	0	0
+2606.12370	2611.05926	2026	Split-KV: Efficient Context Parallelism for Training Diffusion Drafters	0	0	0
+2606.12370	2611.14399	2026	REAL Loss: Optimizing Real Expected Acceptance Length for Speculative Decoding	4	0	0

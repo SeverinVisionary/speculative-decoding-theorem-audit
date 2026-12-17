@@ -1,0 +1,21 @@
+id	group	result	first_verdict	sublabel
+2510.20064	failure	Thm 3 (thm:unbiased_len_estimate)	FAILS	substantive
+2508.15044	failure	Thm 1 (SSS recovers the RLHF optimal solution)	FAILS	substantive
+2601.11652	failure	Thm 1 (Monotonicity of WDT)	FAILS	substantive
+2604.15244	failure	Thm 1 (accuracy-efficiency trade-off)	FAILS	substantive
+2605.18817	failure	Prop. 1 (one-step contraction)	FAILS	substantive
+2606.12370	failure	Prop. 1 (entropy-dependent acceptance)	FAILS	substantive
+2506.03700	failure	Lemma (any |V| x d head factors as E* T, appendix)	FAILS	substantive
+2502.01662	other	Cor. 3.7 (alternate proposal never slower than vanilla collaboration)	HOLDS	
+2502.15197	other	Thm 1 (per-step optimality of TETRIS)	HOLDS	
+2403.00858	other	Lemma 1 (TVD gradient as policy gradient)	HOLDS	
+2608.01651	other	Thm 1 (closed-form tree verification of the gated delta rule)	HOLDS	
+2501.19324	other	Prop. 2.3 (optimal weighting is the largest feasible reward threshold)	FAILS	trivial-gap
+2607.27248	other	Thm (routing superiority)	HOLDS	
+2506.19830	other	Thm 4 (async hybrid optimality)	HOLDS	
+2407.09722	other	Thm 3.5 (perplexity ratio of MTAD vs exact joint decoding)	UNVERIFIABLE	asymptotic
+2412.18910	other	Lemma 1 (drafting to the first rejection is optimal under Assumption 1)	HOLDS	
+2509.11628	other	Thm 1 (prediction error bound, appendix)	UNVERIFIABLE	underspecified
+2502.18779	other	Thm 7 (efficient computation of the optimal acceptance)	HOLDS	
+2512.21323	other	Thm 1 (future token as a deterministic function of context and uniforms)	HOLDS	
+2510.26577	other	Theorem (EAGLE-2/3 selection is a special case of Alg. 1)	FAILS	trivial-gap
