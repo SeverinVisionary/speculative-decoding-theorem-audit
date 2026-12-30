@@ -12,8 +12,8 @@ negative control on tampered copies, and it exits 0 only if all of that passes. 
 run and longer for the negative control (`--no-negative` skips it). GPU runs are documented, not re-run.
 
 Dependencies: Python 3.9 or later. Two HOLDS search scripts (`witnesses/c_2411.05289.py`,
-`witnesses/c_2603.09983.py`) also need numpy and scipy. Everything else uses the standard library. The GPU scripts in
-`sss/` and `run4/` need torch, transformers and datasets and a GPU, and are not run by `reproduce.sh`.
+`witnesses/c_2603.09983.py`) also need numpy and scipy. `run6/run6_table.py` needs numpy. Everything else uses the standard library. The GPU scripts in
+`sss/`, `run4/` and `run6/` need torch, transformers and datasets and a GPU, and are not run by `reproduce.sh`.
 
 Papers are named by arXiv id. `ledger/versions.tsv` gives the version that was read. No paper text is
 redistributed except short quotations of the audited statements in witness docstrings
@@ -113,7 +113,7 @@ Numbers: mean per-token TV to the optimum 0.044, 0.184 and 0.082 for Qwen2.5, Sm
 probability on entropy gives R^2 0.87 to 0.89. Each per-prefix distance is exact, but the means average over the
 sampled prefixes, so they depend on how those prefixes were sampled. For Qwen2.5 this run sampled them with the
 model's repetition penalty of 1.1 (the defect described under `run4/`). The 2510.20064 rows of this run are invalid
-for Qwen2.5. Command: `python3 sss/sss_table.py`.
+for Qwen2.5. Since v1.1 the paper takes these figures from `run6/`. Command: `python3 sss/sss_table.py`.
 
 ## run4/
 
@@ -124,8 +124,8 @@ output and `run_v4.log` the log (session id and credential-lookup warnings remov
 
 Numbers: the estimator ranks every pool in the true order at every K. The bias is at most 1.6% of the expected
 tokens per round (accepted draft tokens plus the bonus token), which is how the run defines it. Relative to accepted
-draft tokens only, the largest bias is 2.06% (Qwen2.5-Coder-0.5B-Instruct at T = 1.0, K = 8). Command:
-`python3 run4/run4_table.py`.
+draft tokens only, the largest bias is 2.06% (Qwen2.5-Coder-0.5B-Instruct at T = 1.0, K = 8). Since v1.1 the
+paper takes these figures from `run6/`. Command: `python3 run4/run4_table.py`.
 
 `INVALID_runs_1-3/` keeps runs 1 and 3 (run 2 is in `sss/`). In runs 1 and 2 the Qwen2.5 target text was not
 sampled from the model's distribution, because the model's generation config sets a repetition penalty of 1.1 and
@@ -133,6 +133,48 @@ sampled from the model's distribution, because the model's generation config set
 covariance estimate disagree by about 3x (0.143 against 0.043 for one drafter), while they agree for SmolLM2 and
 Qwen3. Every 2510.20064 bias estimate and ranking reversal from runs 1 to 3 is withdrawn. `run4_table.py` asserts
 the run 3 disagreement as well. The docstring of `real_models.py` names an L4, but run 1 ran on a T4 (its log).
+
+## run6/
+
+What was run: run 6 on a Colab A100 (`real_models_v6.py`, 75 minutes), the same code as run 5 with 480 prompts
+(320 Alpaca, 160 GSM8K) disjoint from run 5's 120, sampling seed 1087 and a 140-minute cap in place of 58. Every metric uses the softmax the
+sampling loop drew from, no prompt is dropped, and each text stops at the first EOS id of any kind. One script
+measures all three real-model figures the paper prints: the 2510.20064 estimator bias and ranking, the 2508.15044 SSS
+distance to the optimum (as in `sss/`), and the 2606.12370 entropy against max probability. `result_v6.jsonl` holds
+the output, with per-prompt rows. `run_v6.log` is the script's own progress log (run 6 was started inside an existing session, so the log
+has no session lines), with the three `RESULT_JSON` lines removed. They are the lines of `result_v6.jsonl`, and the
+push SHA-256 in the log matches that file.
+
+Numbers: the estimator ranks every pool in the true order at every K, with bias at most 0.8% of the expected tokens
+per round (1.08% of accepted draft tokens only, SmolLM2-135M-Instruct at K = 8). The SSS mean per-token TV to the
+optimum is 0.044, 0.181 and 0.080 for Qwen2.5, SmolLM2 and Qwen3, which is 0.34, 0.45 and 0.36 of the reference's
+distance. The entropy fit gives R^2 0.87 to 0.90. In v1.1 of the paper these replace the `sss/` and `run4/` figures.
+Command: `python3 run6/run6_table.py`.
+
+Gate. Run 5 (`run5_failed_gate/`, L4, 30 minutes, 120 prompts) had a gate fixed before it ran with three conditions
+per drafter: |mean(gamma - a)| < 0.002, a 95% interval of that mean covering 0, and the K = 2 direct bias lying inside
+the 95% interval of the covariance estimate. 9 of 14 drafters failed it: 6 the 0.002 threshold, 1 the interval
+(SmolLM2-360M base, [+0.0004, +0.0078]) and 7 the covariance condition. The first condition was below the noise at
+120 prompts, and the third treats the direct bias as fixed although it is noisier than the covariance estimate. Run 5
+is reported as failed, and its figures are not used (they are close to run 6's except the bias maximum, 1.17%).
+
+The run 6 gate was chosen after run 5 failed and fixed before run 6 ran: for each of the 14 drafters, the Bonferroni
+(1 - 0.05/14) prompt-bootstrap interval (B = 20000) of mean(gamma - a) and of the direct bias minus the covariance
+estimate must both cover 0. Every change from run 5's gate makes it easier to pass. All 14 drafters pass it. Under
+run 5's gate, run 6 fails 5 of 14 drafters. At an unadjusted 95% level, one drafter fails: Qwen2.5-Coder-0.5B-Instruct
+at T = 1.0, whose direct-minus-covariance interval is [+0.0001, +0.0080]. The direct bias of that drafter is 2.7
+times its covariance estimate in run 6 (0.0065 against 0.0024) and 2.3 times in run 5 (0.0066 against 0.0029), the
+same kind of disagreement that exposed the repetition-penalty defect of runs 1 to 3, though the gap is 0.004 against
+0.100 there. The pattern is not limited to that drafter. In both runs four of the five Qwen2.5 drafters have a positive
+mean(gamma - a) and a direct bias about two to three times the covariance estimate. The drafters of a family share
+one target sample, so these are not independent results. A per-family check added after review pools the drafters of
+each family: its 95% interval of mean(gamma - a) covers 0 in all three families (Qwen2.5 +0.0007, [-0.0010, +0.0025]). Its estimator bias stays
+within the 0.8% bound. The gate's intervals for mean(gamma - a) have half-widths of 0.002 to 0.004, so a sampling
+defect smaller than that would pass. `run6_table.py` asserts each of these statements. The
+preregistration texts of runs 5 and 6 were committed to a private repository before each run; this deposit does not
+timestamp them. The deposit build changed two lines of each script: the default dataset name of the result upload is
+redacted and the docstring line pointing to the preregistration is rewritten. The run 5 docstring says T4, but run 5
+ran on an L4 (its log).
 
 ## wisp_model/
 
@@ -198,8 +240,8 @@ sentence labelled as using a false result, and 3 sentences in 2 papers that ment
 
 ## cost/
 
-`gpu_runs.tsv`: the four GPU runs, their GPU, the minutes to their last result, their status and what each is used
-for. `run4/run4_table.py` checks the minutes against the result files and the GPU against the logs. All exact checks
+`gpu_runs.tsv`: the six GPU runs, their GPU, the minutes to their last result, their status and what each is used
+for. `run4/run4_table.py` (runs 1 to 4) and `run6/run6_table.py` (runs 5 and 6) check the minutes against the result files and the GPU against the logs. All exact checks
 ran on one CPU in seconds to a minute each.
 
 ## Not claimed

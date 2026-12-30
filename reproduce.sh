@@ -11,12 +11,13 @@ neg=1; [ "${1:-}" = "--no-negative" ] && neg=0
 fail=0
 step() { echo "== $*"; "$@" || { echo "FAILED: $*"; fail=1; }; }
 "$PY" -c 'import sys; assert sys.version_info >= (3, 9), "Python 3.9 or later"' || exit 1
-"$PY" -c 'import numpy, scipy' 2>/dev/null || { echo "numpy and scipy are required (two witness scripts)"; exit 1; }
+"$PY" -c 'import numpy, scipy' 2>/dev/null || { echo "numpy and scipy are required (two witness scripts and run6/run6_table.py)"; exit 1; }
 step "$PY" tools/check_digests.py
 step "$PY" ledger/check_ledger.py
 step "$PY" tools/expect_witnesses.py .
 step "$PY" sss/sss_table.py
 step "$PY" run4/run4_table.py
+step "$PY" run6/run6_table.py
 step "$PY" readers/score_readers.py
 step "$PY" cite/cite_table.py
 if [ "$fail" -ne 0 ]; then echo "REPRODUCE: FAILED"; exit 1; fi

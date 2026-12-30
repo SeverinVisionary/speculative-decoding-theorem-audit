@@ -1,0 +1,405 @@
+[    4.7s] GPU NVIDIA A100-SXM4-40GB
+
+Generating train split:   0%|          | 0/52002 [00:00<?, ? examples/s]
+Generating train split:  63%|██████▎   | 33000/52002 [00:00<00:00, 327215.98 examples/s]
+Generating train split: 100%|██████████| 52002/52002 [00:00<00:00, 398119.57 examples/s]
+
+Generating train split:   0%|          | 0/7473 [00:00<?, ? examples/s]
+Generating train split: 100%|██████████| 7473/7473 [00:00<00:00, 476099.85 examples/s]
+
+Generating test split:   0%|          | 0/1319 [00:00<?, ? examples/s]
+Generating test split: 100%|██████████| 1319/1319 [00:00<00:00, 306940.02 examples/s]
+[   23.4s] qwen25 eos ids [151643, 151645] target generation_config (ignored): {'repetition_penalty': 1.1, 'temperature': 0.7, 'top_p': 0.8, 'top_k': 20}
+
+[   71.1s] loaded Qwen/Qwen2.5-1.5B-Instruct
+
+[   79.9s] loaded Qwen/Qwen2.5-0.5B
+
+[   87.5s] loaded Qwen/Qwen2.5-0.5B-Instruct
+
+[   94.9s] loaded Qwen/Qwen2.5-Coder-0.5B-Instruct
+[transformers] `past_key_values`/`cache_params` are deprecated. Use `cache` instead.
+/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py:1794: FutureWarning: `past_key_values` is deprecated and will be removed in version 5.40.0 for `Qwen2ForCausalLM.forward`. Use `cache` instead.
+  return forward_call(*args, **kwargs)
+[   99.0s] qwen25 phase 1 prompt 0
+[  109.6s] qwen25 phase 1 prompt 5
+[  118.6s] qwen25 phase 1 prompt 10
+[  129.2s] qwen25 phase 1 prompt 15
+[  139.8s] qwen25 phase 1 prompt 20
+[  152.0s] qwen25 phase 1 prompt 25
+[  165.0s] qwen25 phase 1 prompt 30
+[  176.3s] qwen25 phase 1 prompt 35
+[  185.9s] qwen25 phase 1 prompt 40
+[  194.6s] qwen25 phase 1 prompt 45
+[  206.7s] qwen25 phase 1 prompt 50
+[  217.8s] qwen25 phase 1 prompt 55
+[  229.4s] qwen25 phase 1 prompt 60
+[  240.4s] qwen25 phase 1 prompt 65
+[  250.6s] qwen25 phase 1 prompt 70
+[  265.5s] qwen25 phase 1 prompt 75
+[  274.2s] qwen25 phase 1 prompt 80
+[  289.9s] qwen25 phase 1 prompt 85
+[  303.2s] qwen25 phase 1 prompt 90
+[  317.3s] qwen25 phase 1 prompt 95
+[  330.2s] qwen25 phase 1 prompt 100
+[  341.0s] qwen25 phase 1 prompt 105
+[  353.6s] qwen25 phase 1 prompt 110
+[  366.6s] qwen25 phase 1 prompt 115
+[  380.2s] qwen25 phase 1 prompt 120
+[  395.5s] qwen25 phase 1 prompt 125
+[  409.6s] qwen25 phase 1 prompt 130
+[  422.7s] qwen25 phase 1 prompt 135
+[  438.2s] qwen25 phase 1 prompt 140
+[  450.0s] qwen25 phase 1 prompt 145
+[  463.4s] qwen25 phase 1 prompt 150
+[  474.6s] qwen25 phase 1 prompt 155
+[  482.5s] qwen25 phase 1 prompt 160
+[  494.1s] qwen25 phase 1 prompt 165
+[  507.8s] qwen25 phase 1 prompt 170
+[  518.6s] qwen25 phase 1 prompt 175
+[  526.6s] qwen25 phase 1 prompt 180
+[  539.8s] qwen25 phase 1 prompt 185
+[  546.4s] qwen25 phase 1 prompt 190
+[  557.7s] qwen25 phase 1 prompt 195
+[  572.3s] qwen25 phase 1 prompt 200
+[  582.7s] qwen25 phase 1 prompt 205
+[  597.9s] qwen25 phase 1 prompt 210
+[  609.4s] qwen25 phase 1 prompt 215
+[  619.0s] qwen25 phase 1 prompt 220
+[  627.3s] qwen25 phase 1 prompt 225
+[  639.3s] qwen25 phase 1 prompt 230
+[  651.6s] qwen25 phase 1 prompt 235
+[  665.2s] qwen25 phase 1 prompt 240
+[  675.6s] qwen25 phase 1 prompt 245
+[  684.6s] qwen25 phase 1 prompt 250
+[  700.3s] qwen25 phase 1 prompt 255
+[  710.8s] qwen25 phase 1 prompt 260
+[  720.1s] qwen25 phase 1 prompt 265
+[  728.2s] qwen25 phase 1 prompt 270
+[  738.8s] qwen25 phase 1 prompt 275
+[  752.6s] qwen25 phase 1 prompt 280
+[  766.0s] qwen25 phase 1 prompt 285
+[  780.1s] qwen25 phase 1 prompt 290
+[  792.6s] qwen25 phase 1 prompt 295
+[  799.6s] qwen25 phase 1 prompt 300
+[  809.6s] qwen25 phase 1 prompt 305
+[  825.1s] qwen25 phase 1 prompt 310
+[  833.1s] qwen25 phase 1 prompt 315
+[  846.4s] qwen25 phase 1 prompt 320
+[  861.9s] qwen25 phase 1 prompt 325
+[  877.6s] qwen25 phase 1 prompt 330
+[  893.4s] qwen25 phase 1 prompt 335
+[  909.1s] qwen25 phase 1 prompt 340
+[  922.2s] qwen25 phase 1 prompt 345
+[  937.6s] qwen25 phase 1 prompt 350
+[  953.2s] qwen25 phase 1 prompt 355
+[  968.8s] qwen25 phase 1 prompt 360
+[  984.4s] qwen25 phase 1 prompt 365
+[ 1000.4s] qwen25 phase 1 prompt 370
+[ 1016.1s] qwen25 phase 1 prompt 375
+[ 1031.9s] qwen25 phase 1 prompt 380
+[ 1046.9s] qwen25 phase 1 prompt 385
+[ 1062.5s] qwen25 phase 1 prompt 390
+[ 1078.1s] qwen25 phase 1 prompt 395
+[ 1093.5s] qwen25 phase 1 prompt 400
+[ 1109.4s] qwen25 phase 1 prompt 405
+[ 1125.1s] qwen25 phase 1 prompt 410
+[ 1140.9s] qwen25 phase 1 prompt 415
+[ 1156.7s] qwen25 phase 1 prompt 420
+[ 1172.2s] qwen25 phase 1 prompt 425
+[ 1187.8s] qwen25 phase 1 prompt 430
+[ 1203.5s] qwen25 phase 1 prompt 435
+[ 1218.9s] qwen25 phase 1 prompt 440
+[ 1234.6s] qwen25 phase 1 prompt 445
+[ 1250.4s] qwen25 phase 1 prompt 450
+[ 1266.2s] qwen25 phase 1 prompt 455
+[ 1281.9s] qwen25 phase 1 prompt 460
+[ 1297.6s] qwen25 phase 1 prompt 465
+[ 1313.3s] qwen25 phase 1 prompt 470
+[ 1328.9s] qwen25 phase 1 prompt 475
+
+[ 1379.9s] loaded Qwen/Qwen2.5-1.5B
+[ 1380.1s] qwen25 phase 2 0
+[ 1382.5s] qwen25 phase 2 25
+[ 1384.8s] qwen25 phase 2 50
+[ 1387.2s] qwen25 phase 2 75
+[ 1389.6s] qwen25 phase 2 100
+[ 1392.0s] qwen25 phase 2 125
+[ 1394.4s] qwen25 phase 2 150
+[ 1396.7s] qwen25 phase 2 175
+[ 1399.1s] qwen25 phase 2 200
+[ 1401.5s] qwen25 phase 2 225
+[ 1403.8s] qwen25 phase 2 250
+[ 1406.2s] qwen25 phase 2 275
+[ 1408.6s] qwen25 phase 2 300
+[ 1411.0s] qwen25 phase 2 325
+[ 1413.5s] qwen25 phase 2 350
+[ 1416.0s] qwen25 phase 2 375
+[ 1418.4s] qwen25 phase 2 400
+[ 1420.9s] qwen25 phase 2 425
+[ 1423.3s] qwen25 phase 2 450
+[ 1425.8s] qwen25 phase 2 475
+[ 1458.9s] PUSH verified 701774 4507bece9148166f6e56dad6fd32bea35982206c597991e05a6d0375ad9ba8c6
+[ 1466.3s] qwen3 eos ids [151643, 151645] target generation_config (ignored): {'repetition_penalty': None, 'temperature': 0.6, 'top_p': 0.95, 'top_k': 20}
+
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]
+Fetching 2 files:  50%|█████     | 1/2 [00:13<00:13, 13.06s/it]
+Fetching 2 files: 100%|██████████| 2/2 [00:13<00:00,  6.53s/it]
+
+[ 1503.2s] loaded Qwen/Qwen3-1.7B
+
+[ 1512.3s] loaded Qwen/Qwen3-0.6B
+
+[ 1520.1s] loaded Qwen/Qwen3-0.6B-Base
+/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py:1794: FutureWarning: `past_key_values` is deprecated and will be removed in version 5.40.0 for `Qwen3ForCausalLM.forward`. Use `cache` instead.
+  return forward_call(*args, **kwargs)
+[ 1524.0s] qwen3 phase 1 prompt 0
+[ 1537.0s] qwen3 phase 1 prompt 5
+[ 1554.4s] qwen3 phase 1 prompt 10
+[ 1571.3s] qwen3 phase 1 prompt 15
+[ 1584.5s] qwen3 phase 1 prompt 20
+[ 1601.0s] qwen3 phase 1 prompt 25
+[ 1619.4s] qwen3 phase 1 prompt 30
+[ 1634.1s] qwen3 phase 1 prompt 35
+[ 1649.0s] qwen3 phase 1 prompt 40
+[ 1659.7s] qwen3 phase 1 prompt 45
+[ 1678.8s] qwen3 phase 1 prompt 50
+[ 1695.4s] qwen3 phase 1 prompt 55
+[ 1708.3s] qwen3 phase 1 prompt 60
+[ 1722.1s] qwen3 phase 1 prompt 65
+[ 1737.8s] qwen3 phase 1 prompt 70
+[ 1756.9s] qwen3 phase 1 prompt 75
+[ 1771.6s] qwen3 phase 1 prompt 80
+[ 1790.9s] qwen3 phase 1 prompt 85
+[ 1808.6s] qwen3 phase 1 prompt 90
+[ 1825.9s] qwen3 phase 1 prompt 95
+[ 1845.0s] qwen3 phase 1 prompt 100
+[ 1859.0s] qwen3 phase 1 prompt 105
+[ 1875.1s] qwen3 phase 1 prompt 110
+[ 1892.3s] qwen3 phase 1 prompt 115
+[ 1909.2s] qwen3 phase 1 prompt 120
+[ 1924.2s] qwen3 phase 1 prompt 125
+[ 1942.5s] qwen3 phase 1 prompt 130
+[ 1960.6s] qwen3 phase 1 prompt 135
+[ 1979.4s] qwen3 phase 1 prompt 140
+[ 1994.7s] qwen3 phase 1 prompt 145
+[ 2013.4s] qwen3 phase 1 prompt 150
+[ 2031.5s] qwen3 phase 1 prompt 155
+[ 2044.2s] qwen3 phase 1 prompt 160
+[ 2060.0s] qwen3 phase 1 prompt 165
+[ 2078.5s] qwen3 phase 1 prompt 170
+[ 2096.0s] qwen3 phase 1 prompt 175
+[ 2112.1s] qwen3 phase 1 prompt 180
+[ 2131.5s] qwen3 phase 1 prompt 185
+[ 2142.6s] qwen3 phase 1 prompt 190
+[ 2160.8s] qwen3 phase 1 prompt 195
+[ 2177.6s] qwen3 phase 1 prompt 200
+[ 2191.7s] qwen3 phase 1 prompt 205
+[ 2209.7s] qwen3 phase 1 prompt 210
+[ 2224.4s] qwen3 phase 1 prompt 215
+[ 2242.2s] qwen3 phase 1 prompt 220
+[ 2258.2s] qwen3 phase 1 prompt 225
+[ 2275.5s] qwen3 phase 1 prompt 230
+[ 2291.3s] qwen3 phase 1 prompt 235
+[ 2310.2s] qwen3 phase 1 prompt 240
+[ 2324.7s] qwen3 phase 1 prompt 245
+[ 2339.8s] qwen3 phase 1 prompt 250
+[ 2358.1s] qwen3 phase 1 prompt 255
+[ 2372.1s] qwen3 phase 1 prompt 260
+[ 2387.9s] qwen3 phase 1 prompt 265
+[ 2397.5s] qwen3 phase 1 prompt 270
+[ 2412.2s] qwen3 phase 1 prompt 275
+[ 2431.4s] qwen3 phase 1 prompt 280
+[ 2448.3s] qwen3 phase 1 prompt 285
+[ 2467.7s] qwen3 phase 1 prompt 290
+[ 2485.2s] qwen3 phase 1 prompt 295
+[ 2501.2s] qwen3 phase 1 prompt 300
+[ 2514.6s] qwen3 phase 1 prompt 305
+[ 2533.8s] qwen3 phase 1 prompt 310
+[ 2547.6s] qwen3 phase 1 prompt 315
+[ 2564.1s] qwen3 phase 1 prompt 320
+[ 2583.3s] qwen3 phase 1 prompt 325
+[ 2602.5s] qwen3 phase 1 prompt 330
+[ 2621.6s] qwen3 phase 1 prompt 335
+[ 2641.1s] qwen3 phase 1 prompt 340
+[ 2660.6s] qwen3 phase 1 prompt 345
+[ 2680.0s] qwen3 phase 1 prompt 350
+[ 2699.3s] qwen3 phase 1 prompt 355
+[ 2718.6s] qwen3 phase 1 prompt 360
+[ 2738.0s] qwen3 phase 1 prompt 365
+[ 2757.3s] qwen3 phase 1 prompt 370
+[ 2776.6s] qwen3 phase 1 prompt 375
+[ 2796.0s] qwen3 phase 1 prompt 380
+[ 2815.4s] qwen3 phase 1 prompt 385
+[ 2834.8s] qwen3 phase 1 prompt 390
+[ 2854.2s] qwen3 phase 1 prompt 395
+[ 2873.7s] qwen3 phase 1 prompt 400
+[ 2892.9s] qwen3 phase 1 prompt 405
+[ 2912.4s] qwen3 phase 1 prompt 410
+[ 2931.7s] qwen3 phase 1 prompt 415
+[ 2950.9s] qwen3 phase 1 prompt 420
+[ 2970.3s] qwen3 phase 1 prompt 425
+[ 2989.8s] qwen3 phase 1 prompt 430
+[ 3009.3s] qwen3 phase 1 prompt 435
+[ 3028.7s] qwen3 phase 1 prompt 440
+[ 3048.2s] qwen3 phase 1 prompt 445
+[ 3067.7s] qwen3 phase 1 prompt 450
+[ 3087.3s] qwen3 phase 1 prompt 455
+[ 3106.7s] qwen3 phase 1 prompt 460
+[ 3126.2s] qwen3 phase 1 prompt 465
+[ 3145.6s] qwen3 phase 1 prompt 470
+[ 3165.1s] qwen3 phase 1 prompt 475
+
+[ 3217.1s] loaded Qwen/Qwen3-1.7B-Base
+[ 3217.3s] qwen3 phase 2 0
+[ 3220.4s] qwen3 phase 2 25
+[ 3223.6s] qwen3 phase 2 50
+[ 3226.8s] qwen3 phase 2 75
+[ 3230.1s] qwen3 phase 2 100
+[ 3233.2s] qwen3 phase 2 125
+[ 3236.4s] qwen3 phase 2 150
+[ 3239.6s] qwen3 phase 2 175
+[ 3242.8s] qwen3 phase 2 200
+[ 3246.0s] qwen3 phase 2 225
+[ 3249.2s] qwen3 phase 2 250
+[ 3252.4s] qwen3 phase 2 275
+[ 3255.6s] qwen3 phase 2 300
+[ 3258.7s] qwen3 phase 2 325
+[ 3262.0s] qwen3 phase 2 350
+[ 3265.3s] qwen3 phase 2 375
+[ 3268.6s] qwen3 phase 2 400
+[ 3271.8s] qwen3 phase 2 425
+[ 3275.1s] qwen3 phase 2 450
+[ 3278.4s] qwen3 phase 2 475
+[ 3282.1s] PUSH verified 1249113 1e37e09fdf7c3489566d21a22aa7e9bbbb6ed15cffb2ba7fd9f76c2c0ad2ad71
+[ 3287.9s] smollm2 eos ids [2] target generation_config (ignored): {'repetition_penalty': None, 'temperature': None, 'top_p': None, 'top_k': None}
+
+[ 3322.9s] loaded HuggingFaceTB/SmolLM2-1.7B-Instruct
+
+[ 3327.3s] loaded HuggingFaceTB/SmolLM2-135M-Instruct
+
+[ 3334.6s] loaded HuggingFaceTB/SmolLM2-360M
+
+[ 3341.4s] loaded HuggingFaceTB/SmolLM2-360M-Instruct
+/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py:1794: FutureWarning: `past_key_values` is deprecated and will be removed in version 5.40.0 for `LlamaForCausalLM.forward`. Use `cache` instead.
+  return forward_call(*args, **kwargs)
+[ 3344.2s] smollm2 phase 1 prompt 0
+[ 3353.4s] smollm2 phase 1 prompt 5
+[ 3363.6s] smollm2 phase 1 prompt 10
+[ 3374.5s] smollm2 phase 1 prompt 15
+[ 3385.2s] smollm2 phase 1 prompt 20
+[ 3394.0s] smollm2 phase 1 prompt 25
+[ 3406.4s] smollm2 phase 1 prompt 30
+[ 3416.5s] smollm2 phase 1 prompt 35
+[ 3427.2s] smollm2 phase 1 prompt 40
+[ 3436.4s] smollm2 phase 1 prompt 45
+[ 3446.7s] smollm2 phase 1 prompt 50
+[ 3454.6s] smollm2 phase 1 prompt 55
+[ 3464.0s] smollm2 phase 1 prompt 60
+[ 3471.1s] smollm2 phase 1 prompt 65
+[ 3480.9s] smollm2 phase 1 prompt 70
+[ 3494.3s] smollm2 phase 1 prompt 75
+[ 3505.6s] smollm2 phase 1 prompt 80
+[ 3518.5s] smollm2 phase 1 prompt 85
+[ 3529.6s] smollm2 phase 1 prompt 90
+[ 3542.6s] smollm2 phase 1 prompt 95
+[ 3556.0s] smollm2 phase 1 prompt 100
+[ 3565.6s] smollm2 phase 1 prompt 105
+[ 3575.2s] smollm2 phase 1 prompt 110
+[ 3586.4s] smollm2 phase 1 prompt 115
+[ 3597.9s] smollm2 phase 1 prompt 120
+[ 3607.6s] smollm2 phase 1 prompt 125
+[ 3616.8s] smollm2 phase 1 prompt 130
+[ 3629.0s] smollm2 phase 1 prompt 135
+[ 3642.1s] smollm2 phase 1 prompt 140
+[ 3654.0s] smollm2 phase 1 prompt 145
+[ 3665.8s] smollm2 phase 1 prompt 150
+[ 3677.9s] smollm2 phase 1 prompt 155
+[ 3684.7s] smollm2 phase 1 prompt 160
+[ 3696.2s] smollm2 phase 1 prompt 165
+[ 3708.1s] smollm2 phase 1 prompt 170
+[ 3718.6s] smollm2 phase 1 prompt 175
+[ 3729.3s] smollm2 phase 1 prompt 180
+[ 3738.9s] smollm2 phase 1 prompt 185
+[ 3747.6s] smollm2 phase 1 prompt 190
+[ 3756.7s] smollm2 phase 1 prompt 195
+[ 3768.8s] smollm2 phase 1 prompt 200
+[ 3776.7s] smollm2 phase 1 prompt 205
+[ 3788.4s] smollm2 phase 1 prompt 210
+[ 3797.6s] smollm2 phase 1 prompt 215
+[ 3808.8s] smollm2 phase 1 prompt 220
+[ 3816.6s] smollm2 phase 1 prompt 225
+[ 3826.9s] smollm2 phase 1 prompt 230
+[ 3835.9s] smollm2 phase 1 prompt 235
+[ 3848.6s] smollm2 phase 1 prompt 240
+[ 3858.2s] smollm2 phase 1 prompt 245
+[ 3869.9s] smollm2 phase 1 prompt 250
+[ 3881.8s] smollm2 phase 1 prompt 255
+[ 3891.5s] smollm2 phase 1 prompt 260
+[ 3902.7s] smollm2 phase 1 prompt 265
+[ 3909.5s] smollm2 phase 1 prompt 270
+[ 3920.6s] smollm2 phase 1 prompt 275
+[ 3932.0s] smollm2 phase 1 prompt 280
+[ 3944.4s] smollm2 phase 1 prompt 285
+[ 3956.4s] smollm2 phase 1 prompt 290
+[ 3967.7s] smollm2 phase 1 prompt 295
+[ 3978.0s] smollm2 phase 1 prompt 300
+[ 3985.5s] smollm2 phase 1 prompt 305
+[ 3998.8s] smollm2 phase 1 prompt 310
+[ 4007.1s] smollm2 phase 1 prompt 315
+[ 4017.1s] smollm2 phase 1 prompt 320
+[ 4029.9s] smollm2 phase 1 prompt 325
+[ 4042.8s] smollm2 phase 1 prompt 330
+[ 4056.2s] smollm2 phase 1 prompt 335
+[ 4068.4s] smollm2 phase 1 prompt 340
+[ 4080.7s] smollm2 phase 1 prompt 345
+[ 4093.7s] smollm2 phase 1 prompt 350
+[ 4107.1s] smollm2 phase 1 prompt 355
+[ 4120.3s] smollm2 phase 1 prompt 360
+[ 4133.7s] smollm2 phase 1 prompt 365
+[ 4147.0s] smollm2 phase 1 prompt 370
+[ 4160.2s] smollm2 phase 1 prompt 375
+[ 4173.4s] smollm2 phase 1 prompt 380
+[ 4185.3s] smollm2 phase 1 prompt 385
+[ 4198.6s] smollm2 phase 1 prompt 390
+[ 4211.8s] smollm2 phase 1 prompt 395
+[ 4224.3s] smollm2 phase 1 prompt 400
+[ 4237.8s] smollm2 phase 1 prompt 405
+[ 4251.1s] smollm2 phase 1 prompt 410
+[ 4264.4s] smollm2 phase 1 prompt 415
+[ 4277.4s] smollm2 phase 1 prompt 420
+[ 4290.2s] smollm2 phase 1 prompt 425
+[ 4303.8s] smollm2 phase 1 prompt 430
+[ 4315.4s] smollm2 phase 1 prompt 435
+[ 4327.1s] smollm2 phase 1 prompt 440
+[ 4340.1s] smollm2 phase 1 prompt 445
+[ 4352.9s] smollm2 phase 1 prompt 450
+[ 4366.1s] smollm2 phase 1 prompt 455
+[ 4378.8s] smollm2 phase 1 prompt 460
+[ 4392.1s] smollm2 phase 1 prompt 465
+[ 4405.4s] smollm2 phase 1 prompt 470
+[ 4418.7s] smollm2 phase 1 prompt 475
+
+[ 4471.3s] loaded HuggingFaceTB/SmolLM2-1.7B
+[ 4471.4s] smollm2 phase 2 0
+[ 4474.0s] smollm2 phase 2 25
+[ 4476.6s] smollm2 phase 2 50
+[ 4479.2s] smollm2 phase 2 75
+[ 4481.8s] smollm2 phase 2 100
+[ 4484.3s] smollm2 phase 2 125
+[ 4486.9s] smollm2 phase 2 150
+[ 4489.5s] smollm2 phase 2 175
+[ 4492.0s] smollm2 phase 2 200
+[ 4494.6s] smollm2 phase 2 225
+[ 4497.2s] smollm2 phase 2 250
+[ 4499.8s] smollm2 phase 2 275
+[ 4502.4s] smollm2 phase 2 300
+[ 4505.0s] smollm2 phase 2 325
+[ 4507.7s] smollm2 phase 2 350
+[ 4510.3s] smollm2 phase 2 375
+[ 4512.9s] smollm2 phase 2 400
+[ 4515.5s] smollm2 phase 2 425
+[ 4518.1s] smollm2 phase 2 450
+[ 4520.8s] smollm2 phase 2 475
+[ 4554.9s] PUSH verified 1952009 5caef413633711d0837e22a4030723bf8df1449404c3f8d6529273880eb6ec52
+[ 4555.1s] all done

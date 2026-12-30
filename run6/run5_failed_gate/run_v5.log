@@ -1,0 +1,276 @@
+== L4 start Sun Dec 27 14:59:03 PST 2026
+[colab] Creating session 'run5'...
+[colab] Session READY (run5). Executing real_models_v5.py...
+[    8.5s] GPU NVIDIA L4
+README.md:   0%|          | 0.00/7.47k [00:00<?, ?B/s]
+data/train-00000-of-00001-a09b74b3ef9c3b(…): reconstructing file:   0%|         
+|  0.00B / 24.2MB            
+data/train-00000-of-00001-a09b74b3ef9c3b(…): downloading bytes:           |  
+0.00B            
+Generating train split:   0%|          | 0/52002 [00:00<?, ? examples/s]
+README.md:   0%|          | 0.00/7.93k [00:00<?, ?B/s]
+main/train-00000-of-00001.parquet: reconstructing file:   0%|          |  0.00B 
+/ 2.31MB            
+main/train-00000-of-00001.parquet: downloading bytes:           |  0.00B        
+main/test-00000-of-00001.parquet: reconstructing file:   0%|          |  0.00B /
+419kB            
+main/test-00000-of-00001.parquet: downloading bytes:           |  0.00B         
+Generating train split:   0%|          | 0/7473 [00:00<?, ? examples/s]
+Generating test split:   0%|          | 0/1319 [00:00<?, ? examples/s]
+config.json:   0%|          | 0.00/660 [00:00<?, ?B/s]
+tokenizer_config.json:   0%|          | 0.00/7.30k [00:00<?, ?B/s]
+vocab.json:   0%|          | 0.00/2.78M [00:00<?, ?B/s]
+merges.txt:   0%|          | 0.00/1.67M [00:00<?, ?B/s]
+tokenizer.json:   0%|          | 0.00/7.03M [00:00<?, ?B/s]
+generation_config.json:   0%|          | 0.00/242 [00:00<?, ?B/s]
+[   28.9s] qwen25 eos ids [151643, 151645] target generation_config (ignored): {'repetition_penalty': 1.1, 'temperature': 0.7, 'top_p': 0.8, 'top_k': 20}
+config.json:   0%|          | 0.00/684 [00:00<?, ?B/s]
+tokenizer_config.json:   0%|          | 0.00/7.23k [00:00<?, ?B/s]
+vocab.json:   0%|          | 0.00/2.78M [00:00<?, ?B/s]
+merges.txt:   0%|          | 0.00/1.67M [00:00<?, ?B/s]
+tokenizer.json:   0%|          | 0.00/7.03M [00:00<?, ?B/s]
+config.json:   0%|          | 0.00/659 [00:00<?, ?B/s]
+tokenizer_config.json:   0%|          | 0.00/7.30k [00:00<?, ?B/s]
+vocab.json:   0%|          | 0.00/2.78M [00:00<?, ?B/s]
+merges.txt:   0%|          | 0.00/1.67M [00:00<?, ?B/s]
+tokenizer.json:   0%|          | 0.00/7.03M [00:00<?, ?B/s]
+config.json:   0%|          | 0.00/659 [00:00<?, ?B/s]
+tokenizer_config.json:   0%|          | 0.00/7.30k [00:00<?, ?B/s]
+vocab.json:   0%|          | 0.00/2.78M [00:00<?, ?B/s]
+merges.txt:   0%|          | 0.00/1.67M [00:00<?, ?B/s]
+tokenizer.json:   0%|          | 0.00/7.03M [00:00<?, ?B/s]
+config.json:   0%|          | 0.00/681 [00:00<?, ?B/s]
+tokenizer_config.json:   0%|          | 0.00/7.23k [00:00<?, ?B/s]
+vocab.json:   0%|          | 0.00/2.78M [00:00<?, ?B/s]
+merges.txt:   0%|          | 0.00/1.67M [00:00<?, ?B/s]
+tokenizer.json:   0%|          | 0.00/7.03M [00:00<?, ?B/s]
+model.safetensors: reconstructing file:   0%|          |  0.00B / 3.09GB        
+model.safetensors: downloading bytes:           |  0.00B            
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]
+[   81.6s] loaded Qwen/Qwen2.5-1.5B-Instruct
+model.safetensors: reconstructing file:   0%|          |  0.00B /  988MB        
+model.safetensors: downloading bytes:           |  0.00B            
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]
+generation_config.json:   0%|          | 0.00/138 [00:00<?, ?B/s]
+[   89.3s] loaded Qwen/Qwen2.5-0.5B
+model.safetensors: reconstructing file:   0%|          |  0.00B /  988MB        
+model.safetensors: downloading bytes:           |  0.00B            
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]
+generation_config.json:   0%|          | 0.00/242 [00:00<?, ?B/s]
+[   96.3s] loaded Qwen/Qwen2.5-0.5B-Instruct
+model.safetensors: reconstructing file:   0%|          |  0.00B /  988MB        
+model.safetensors: downloading bytes:           |  0.00B            
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]
+generation_config.json:   0%|          | 0.00/243 [00:00<?, ?B/s]
+[  103.6s] loaded Qwen/Qwen2.5-Coder-0.5B-Instruct
+[transformers] `past_key_values`/`cache_params` are deprecated. Use `cache` instead.
+/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py:1794: FutureWarning: `past_key_values` is deprecated and will be removed in version 5.40.0 for `Qwen2ForCausalLM.forward`. Use `cache` instead.
+  return forward_call(*args, **kwargs)
+[  108.5s] qwen25 phase 1 prompt 0
+[  117.8s] qwen25 phase 1 prompt 5
+[  133.1s] qwen25 phase 1 prompt 10
+[  144.4s] qwen25 phase 1 prompt 15
+[  158.3s] qwen25 phase 1 prompt 20
+[  168.6s] qwen25 phase 1 prompt 25
+[  185.0s] qwen25 phase 1 prompt 30
+[  191.5s] qwen25 phase 1 prompt 35
+[  202.2s] qwen25 phase 1 prompt 40
+[  216.4s] qwen25 phase 1 prompt 45
+[  231.0s] qwen25 phase 1 prompt 50
+[  245.5s] qwen25 phase 1 prompt 55
+[  256.8s] qwen25 phase 1 prompt 60
+[  269.2s] qwen25 phase 1 prompt 65
+[  281.8s] qwen25 phase 1 prompt 70
+[  294.4s] qwen25 phase 1 prompt 75
+[  309.5s] qwen25 phase 1 prompt 80
+[  327.4s] qwen25 phase 1 prompt 85
+[  345.4s] qwen25 phase 1 prompt 90
+[  363.4s] qwen25 phase 1 prompt 95
+[  381.7s] qwen25 phase 1 prompt 100
+[  399.8s] qwen25 phase 1 prompt 105
+[  418.0s] qwen25 phase 1 prompt 110
+[  436.4s] qwen25 phase 1 prompt 115
+model.safetensors: reconstructing file:   0%|          |  0.00B / 3.09GB        
+model.safetensors: downloading bytes:           |  0.00B            
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]
+generation_config.json:   0%|          | 0.00/138 [00:00<?, ?B/s]
+[  476.2s] loaded Qwen/Qwen2.5-1.5B
+[  476.3s] qwen25 phase 2 0
+[  479.9s] qwen25 phase 2 25
+[  483.4s] qwen25 phase 2 50
+[  487.0s] qwen25 phase 2 75
+[  491.6s] qwen25 phase 2 100
+RESULT_JSON qwen25 {"m1": {"drafters": {"Qwen2.5-0.5B-Instruct@T0.6": {"prompts_all": 120, "prompts_ge8": 115, "diag_mean": 0.003416666278045572, "diag_ci": [-0.001806617509319955, 0.008430086007766442], "diag_mean_ge8": 0.003354786643745084, "K2": {"prompts": 120, "paper": 2.494993540260966, "repaired": 2.4873123854063794, "bias_pct": 0.3088134365290651, "bias_ci": [-0.004565849490827197, 0.02000398492848737]}, "K4": {"prompts": 119, "paper": 3.560162691548305, "repaired": 3.5430532843641136, "bias_pct": 0.4829000811163997, "bias_ci": [-0.015203824148132698, 0.047657305678141484]}, "K8": {"prompts": 115, "paper": 4.953049635904431, "repaired": 4.905814224565127, "bias_pct": 0.9628454967328448, "bias_ci": [-0.03491111506082542, 0.1226212433510349]}, "direct2": 0.007681154854586542, "cov2": 0.0024345066444817817, "cov2_ci": [-0.001226018427202151, 0.006156385462594347]}, "Qwen2.5-0.5B-Instruct@T1.0": {"prompts_all": 120, "prompts_ge8": 115, "diag_mean": 0.0020314722977545097, "diag_ci": [-0.0015673539317098918, 0.005556160540482435], "diag_mean_ge8": 0.002027055644694305, "K2": {"prompts": 120, "paper": 2.5313715694928787, "repaired": 2.5269273992400287, "bias_pct": 0.17587249456341159, "bias_ci": [-0.004743261225606139, 0.013411839525464556]}, "K4": {"prompts": 119, "paper": 3.6471677168554697, "repaired": 3.6359636941010085, "bias_pct": 0.3081445167518737, "bias_ci": [-0.013042915233216284, 0.035467459788777675]}, "K8": {"prompts": 115, "paper": 5.13761595997792, "repaired": 5.1025918674618795, "bias_pct": 0.6863980781880885, "bias_ci": [-0.030416377344828154, 0.09654717680500924]}, "direct2": 0.004444170252849969, "cov2": 0.0018990317044700067, "cov2_ci": [-0.0008831974594782252, 0.0046751593532352925]}, "Qwen2.5-0.5B-Instruct@T1.4": {"prompts_all": 120, "prompts_ge8": 115, "diag_mean": -0.0008417187438382136, "diag_ci": [-0.004094480202524338, 0.0025573056527337353], "diag_mean_ge8": -0.0008258722860367336, "K2": {"prompts": 120, "paper": 2.3495607015300517, "repaired": 2.3523688874521125, "bias_pct": -0.11937693688435225, "bias_ci": [-0.010549124013492187, 0.005233803329038486]}, "K4": {"prompts": 119, "paper": 3.2144594337921952, "repaired": 3.2176409614172012, "bias_pct": -0.09887764555324141, "bias_ci": [-0.022865750536041243, 0.015993711685342953]}, "K8": {"prompts": 115, "paper": 4.239244513260449, "repaired": 4.231224053634313, "bias_pct": 0.18955412250614145, "bias_ci": [-0.03465145269885812, 0.050815101916233944]}, "direct2": -0.0028081859220608968, "cov2": -0.00031170468292425317, "cov2_ci": [-0.002654528307114797, 0.0021056471073440265]}, "Qwen2.5-0.5B@T1.0": {"prompts_all": 120, "prompts_ge8": 115, "diag_mean": 0.001791319403816128, "diag_ci": [-0.002129491376110361, 0.005706951958422308], "diag_mean_ge8": 0.0019028298658047913, "K2": {"prompts": 120, "paper": 2.4324668626890333, "repaired": 2.428556720672201, "bias_pct": 0.1610068228404371, "bias_ci": [-0.005810667115841923, 0.013631766680094111]}, "K4": {"prompts": 119, "paper": 3.416091120473396, "repaired": 3.405095816844257, "bias_pct": 0.32290731951647444, "bias_ci": [-0.01326977184925718, 0.033401333730376084]}, "K8": {"prompts": 115, "paper": 4.637412139172713, "repaired": 4.607265341535405, "bias_pct": 0.6543317000982762, "bias_ci": [-0.02751779830251034, 0.08563667489623636]}, "direct2": 0.003910142016832643, "cov2": 0.001807225423260241, "cov2_ci": [-0.0012142572812812392, 0.004764795961161656]}, "Qwen2.5-Coder-0.5B-Instruct@T1.0": {"prompts_all": 120, "prompts_ge8": 115, "diag_mean": 0.0026620264231882137, "diag_ci": [-0.0012457757119920287, 0.006861292832274107], "diag_mean_ge8": 0.0026187773375707228, "K2": {"prompts": 120, "paper": 2.3993184711214988, "repaired": 2.392688018986231, "bias_pct": 0.27711310804645617, "bias_ci": [-0.0033707437967481304, 0.016853635806299658]}, "K4": {"prompts": 119, "paper": 3.3300340453788215, "repaired": 3.313148785703207, "bias_pct": 0.5096438695562755, "bias_ci": [-0.008412968836442122, 0.043498140010259354]}, "K8": {"prompts": 115, "paper": 4.462376450573321, "repaired": 4.419025281997854, "bias_pct": 0.9810120062464955, "bias_ci": [-0.018013707036485634, 0.1044074591828654]}, "direct2": 0.006630452135267945, "cov2": 0.0028601520511337504, "cov2_ci": [-6.132548131347589e-05, 0.0059601845632937045]}}, "rank_paper_K2": ["Qwen2.5-0.5B-Instruct@T1.0", "Qwen2.5-0.5B-Instruct@T0.6", "Qwen2.5-0.5B@T1.0", "Qwen2.5-Coder-0.5B-Instruct@T1.0", "Qwen2.5-0.5B-Instruct@T1.4"], "rank_true_K2": ["Qwen2.5-0.5B-Instruct@T1.0", "Qwen2.5-0.5B-Instruct@T0.6", "Qwen2.5-0.5B@T1.0", "Qwen2.5-Coder-0.5B-Instruct@T1.0", "Qwen2.5-0.5B-Instruct@T1.4"], "rank_paper_K4": ["Qwen2.5-0.5B-Instruct@T1.0", "Qwen2.5-0.5B-Instruct@T0.6", "Qwen2.5-0.5B@T1.0", "Qwen2.5-Coder-0.5B-Instruct@T1.0", "Qwen2.5-0.5B-Instruct@T1.4"], "rank_true_K4": ["Qwen2.5-0.5B-Instruct@T1.0", "Qwen2.5-0.5B-Instruct@T0.6", "Qwen2.5-0.5B@T1.0", "Qwen2.5-Coder-0.5B-Instruct@T1.0", "Qwen2.5-0.5B-Instruct@T1.4"], "rank_paper_K8": ["Qwen2.5-0.5B-Instruct@T1.0", "Qwen2.5-0.5B-Instruct@T0.6", "Qwen2.5-0.5B@T1.0", "Qwen2.5-Coder-0.5B-Instruct@T1.0", "Qwen2.5-0.5B-Instruct@T1.4"], "rank_true_K8": ["Qwen2.5-0.5B-Instruct@T1.0", "Qwen2.5-0.5B-Instruct@T0.6", "Qwen2.5-0.5B@T1.0", "Qwen2.5-Coder-0.5B-Instruct@T1.0", "Qwen2.5-0.5B-Instruct@T1.4"]}, "m2_sss": {"n_tokens": 9107, "tv_mean": 0.04406550847341629, "tv_median": 0.008642109883892093, "tv_p90": 0.12307019496929851, "tv_max": 0.9356009508326589, "ref_to_opt_mean": 0.1308129087322793, "ratio_of_means": 0.3368590217927225, "ratio_ci": [0.32529175090972823, 0.3490595593043923], "P_mass_minmax": [0.9999996666738082, 1.0000008691440487]}, "m3_target": {"n_positions": 9107, "pairs": 199959, "discordant_frac": 0.04037327652168694, "lin_a": 0.9783866824058817, "lin_b": 0.26371317363475477, "lin_r2": 0.8844834892962266, "maxp_range_at_fixed_H": {"H[0.0,0.1)": {"n": 3369, "maxp_min": 0.9797675609588623, "maxp_max": 1.0}, "H[0.1,0.2)": {"n": 509, "maxp_min": 0.9523597955703735, "maxp_max": 0.9882436990737915}, "H[0.2,0.30000000000000004)": {"n": 365, "maxp_min": 0.9134392738342285, "maxp_max": 0.977155327796936}, "H[0.3,0.4)": {"n": 306, "maxp_min": 0.8709113001823425, "maxp_max": 0.9585229754447937}, "H[0.4,0.5)": {"n": 271, "maxp_min": 0.8084902167320251, "maxp_max": 0.9538876414299011}, "H[0.5,0.6)": {"n": 295, "maxp_min": 0.7149981260299683, "maxp_max": 0.9257526993751526}, "H[0.6,0.7)": {"n": 359, "maxp_min": 0.5095430612564087, "maxp_max": 0.9187222123146057}, "H[0.7,0.7999999999999999)": {"n": 323, "maxp_min": 0.4940377473831177, "maxp_max": 0.9036816358566284}, "H[0.8,0.9)": {"n": 290, "maxp_min": 0.48663029074668884, "maxp_max": 0.8736860156059265}, "H[0.9,1.0)": {"n": 294, "maxp_min": 0.47257861495018005, "maxp_max": 0.8649344444274902}, "H[1.0,1.1)": {"n": 274, "maxp_min": 0.3877761662006378, "maxp_max": 0.8396416902542114}, "H[1.1,1.2000000000000002)": {"n": 251, "maxp_min": 0.3636528253555298, "maxp_max": 0.8242214918136597}, "H[1.2,1.3)": {"n": 213, "maxp_min": 0.34075331687927246, "maxp_max": 0.813876748085022}, "H[1.3,1.4000000000000001)": {"n": 204, "maxp_min": 0.31944337487220764, "maxp_max": 0.8168630003929138}, "H[1.4,1.5)": {"n": 181, "maxp_min": 0.33308565616607666, "maxp_max": 0.7600823044776917}, "H[1.5,1.6)": {"n": 160, "maxp_min": 0.2841742932796478, "maxp_max": 0.7289939522743225}, "H[1.6,1.7000000000000002)": {"n": 158, "maxp_min": 0.2761542797088623, "maxp_max": 0.7343634963035583}, "H[1.7,1.8)": {"n": 134, "maxp_min": 0.2902122735977173, "maxp_max": 0.7549010515213013}, "H[1.8,1.9000000000000001)": {"n": 120, "maxp_min": 0.23147794604301453, "maxp_max": 0.679530680179596}, "H[1.9,2.0)": {"n": 110, "maxp_min": 0.23981700837612152, "maxp_max": 0.6955153346061707}, "H[2.0,2.1)": {"n": 124, "maxp_min": 0.23713219165802002, "maxp_max": 0.672317385673523}, "H[2.1,2.2)": {"n": 87, "maxp_min": 0.22311200201511383, "maxp_max": 0.6575824022293091}, "H[2.2,2.3000000000000003)": {"n": 74, "maxp_min": 0.20369946956634521, "maxp_max": 0.5936024188995361}, "H[2.3,2.4)": {"n": 71, "maxp_min": 0.175640270113945, "maxp_max": 0.5927177667617798}, "H[2.4,2.5)": {"n": 69, "maxp_min": 0.16955025494098663, "maxp_max": 0.5363264083862305}, "H[2.5,2.6)": {"n": 64, "maxp_min": 0.20287467539310455, "maxp_max": 0.5743532776832581}, "H[2.6,2.7)": {"n": 50, "maxp_min": 0.18808652460575104, "maxp_max": 0.49793723225593567}, "H[2.7,2.8000000000000003)": {"n": 62, "maxp_min": 0.19026035070419312, "maxp_max": 0.5083792209625244}, "H[2.8,2.9)": {"n": 50, "maxp_min": 0.14309881627559662, "maxp_max": 0.44917556643486023}, "H[2.9,3.0)": {"n": 34, "maxp_min": 0.14633113145828247, "maxp_max": 0.4316941797733307}, "H[3.0,3.1)": {"n": 33, "maxp_min": 0.12180820852518082, "maxp_max": 0.3717251420021057}, "H[3.1,3.2)": {"n": 24, "maxp_min": 0.12591968476772308, "maxp_max": 0.39658671617507935}, "H[3.2,3.3000000000000003)": {"n": 28, "maxp_min": 0.15037789940834045, "maxp_max": 0.38955721259117126}, "H[3.4,3.5)": {"n": 20, "maxp_min": 0.11822015047073364, "maxp_max": 0.35891014337539673}}}, "n_prompts": 120, "gen_len": [96, 6, 96, 6, 96, 35, 96, 96, 96, 24, 96, 96, 96, 12, 7, 84, 15, 96, 96, 96, 65, 53, 12, 96, 9, 96, 96, 58, 96, 96, 93, 10, 17, 17, 20, 96, 96, 23, 51, 9, 96, 82, 96, 96, 8, 96, 87, 96, 17, 96, 96, 96, 12, 96, 85, 96, 4, 96, 96, 3, 96, 96, 14, 96, 96, 23, 96, 9, 96, 32, 96, 96, 77, 89, 16, 56, 96, 96, 30, 82, 96, 96, 96, 96, 96, 96, 96, 96, 96, 96, 96, 96, 96, 96, 96, 96, 96, 96, 96, 96, 96, 96, 96, 96, 96, 96, 96, 96, 96, 96, 96, 96, 96, 96, 96, 96, 96, 96, 96, 75], "short_prompts": {"g<3": 0, "g<8": 5}, "cache_vs_full": {"max_abs_prob_diff": 3.463029861450195e-05, "mean_tv": 2.1766570728652873e-06}, "eos": [151643, 151645], "roles_m2": ["Qwen/Qwen2.5-1.5B", "Qwen/Qwen2.5-0.5B", "Qwen/Qwen2.5-0.5B-Instruct"], "seed": 1086, "seconds": 495.4889507293701}
+result_v5.jsonl:   0%|          | 0.00/9.83k [00:00<?, ?B/s]
+[  499.9s] PUSH verified 9829 61d0931a725a949367cd3c4d2c9a0a9b23613d1de40ed536b3ecf26d3f55072a
+config.json:   0%|          | 0.00/726 [00:00<?, ?B/s]
+tokenizer_config.json:   0%|          | 0.00/9.73k [00:00<?, ?B/s]
+vocab.json:   0%|          | 0.00/2.78M [00:00<?, ?B/s]
+merges.txt:   0%|          | 0.00/1.67M [00:00<?, ?B/s]
+tokenizer.json: reconstructing file:   0%|          |  0.00B / 11.4MB           
+tokenizer.json: downloading bytes:           |  0.00B            
+generation_config.json:   0%|          | 0.00/239 [00:00<?, ?B/s]
+[  508.8s] qwen3 eos ids [151643, 151645] target generation_config (ignored): {'repetition_penalty': None, 'temperature': 0.6, 'top_p': 0.95, 'top_k': 20}
+config.json:   0%|          | 0.00/727 [00:00<?, ?B/s]
+tokenizer_config.json:   0%|          | 0.00/9.68k [00:00<?, ?B/s]
+vocab.json:   0%|          | 0.00/2.78M [00:00<?, ?B/s]
+merges.txt:   0%|          | 0.00/1.67M [00:00<?, ?B/s]
+tokenizer.json:   0%|          | 0.00/7.03M [00:00<?, ?B/s]
+config.json:   0%|          | 0.00/727 [00:00<?, ?B/s]
+tokenizer_config.json:   0%|          | 0.00/9.68k [00:00<?, ?B/s]
+vocab.json:   0%|          | 0.00/2.78M [00:00<?, ?B/s]
+merges.txt:   0%|          | 0.00/1.67M [00:00<?, ?B/s]
+tokenizer.json:   0%|          | 0.00/7.03M [00:00<?, ?B/s]
+config.json:   0%|          | 0.00/726 [00:00<?, ?B/s]
+tokenizer_config.json:   0%|          | 0.00/9.73k [00:00<?, ?B/s]
+vocab.json:   0%|          | 0.00/2.78M [00:00<?, ?B/s]
+merges.txt:   0%|          | 0.00/1.67M [00:00<?, ?B/s]
+model.safetensors.index.json:   0%|          | 0.00/25.6k [00:00<?, ?B/s]
+Downloading bytes:           |  0.00B            
+Reconstructing (incomplete total...): |          |  0.00B /  0.00B            
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]
+[  565.8s] loaded Qwen/Qwen3-1.7B
+model.safetensors: reconstructing file:   0%|          |  0.00B / 1.50GB        
+model.safetensors: downloading bytes:           |  0.00B            
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]
+generation_config.json:   0%|          | 0.00/239 [00:00<?, ?B/s]
+[  612.7s] loaded Qwen/Qwen3-0.6B
+model.safetensors: reconstructing file:   0%|          |  0.00B / 1.19GB        
+model.safetensors: downloading bytes:           |  0.00B            
+Loading weights:   0%|          | 0/310 [00:00<?, ?it/s]
+generation_config.json:   0%|          | 0.00/138 [00:00<?, ?B/s]
+[  625.3s] loaded Qwen/Qwen3-0.6B-Base
+/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py:1794: FutureWarning: `past_key_values` is deprecated and will be removed in version 5.40.0 for `Qwen3ForCausalLM.forward`. Use `cache` instead.
+  return forward_call(*args, **kwargs)
+[  629.1s] qwen3 phase 1 prompt 0
+[  645.0s] qwen3 phase 1 prompt 5
+[  667.0s] qwen3 phase 1 prompt 10
+[  681.4s] qwen3 phase 1 prompt 15
+[  700.0s] qwen3 phase 1 prompt 20
+[  712.8s] qwen3 phase 1 prompt 25
+[  734.8s] qwen3 phase 1 prompt 30
+[  747.1s] qwen3 phase 1 prompt 35
+[  764.0s] qwen3 phase 1 prompt 40
+[  784.4s] qwen3 phase 1 prompt 45
+[  802.8s] qwen3 phase 1 prompt 50
+[  821.1s] qwen3 phase 1 prompt 55
+[  841.6s] qwen3 phase 1 prompt 60
+[  857.5s] qwen3 phase 1 prompt 65
+[  876.8s] qwen3 phase 1 prompt 70
+[  895.7s] qwen3 phase 1 prompt 75
+[  915.8s] qwen3 phase 1 prompt 80
+[  937.2s] qwen3 phase 1 prompt 85
+[  959.2s] qwen3 phase 1 prompt 90
+[  981.3s] qwen3 phase 1 prompt 95
+[ 1003.4s] qwen3 phase 1 prompt 100
+[ 1025.4s] qwen3 phase 1 prompt 105
+[ 1047.5s] qwen3 phase 1 prompt 110
+[ 1069.5s] qwen3 phase 1 prompt 115
+model.safetensors: reconstructing file:   0%|          |  0.00B / 3.44GB        
+model.safetensors: downloading bytes:           |  0.00B            
+Loading weights:   0%|          | 0/310 [00:00<?, ?it/s]
+generation_config.json:   0%|          | 0.00/138 [00:00<?, ?B/s]
+[ 1204.5s] loaded Qwen/Qwen3-1.7B-Base
+[ 1204.7s] qwen3 phase 2 0
+[ 1208.6s] qwen3 phase 2 25
+[ 1212.4s] qwen3 phase 2 50
+[ 1216.3s] qwen3 phase 2 75
+[ 1221.3s] qwen3 phase 2 100
+RESULT_JSON qwen3 {"m1": {"drafters": {"Qwen3-0.6B-Base@T1.0": {"prompts_all": 120, "prompts_ge8": 119, "diag_mean": -0.0007915053855582981, "diag_ci": [-0.0041570585307472985, 0.002531004696000404], "diag_mean_ge8": -0.0007920568494845945, "K2": {"prompts": 120, "paper": 2.286927836775384, "repaired": 2.2894375413965085, "bias_pct": -0.1096210128359143, "bias_ci": [-0.01070671463275121, 0.005932125974577437]}, "K4": {"prompts": 120, "paper": 3.072359777453118, "repaired": 3.076482276853083, "bias_pct": -0.134000427403147, "bias_ci": [-0.02234390777664761, 0.014628102215646172]}, "K8": {"prompts": 119, "paper": 3.930841704810929, "repaired": 3.9352017699126915, "bias_pct": -0.11079648151964827, "bias_ci": [-0.040220142604512114, 0.032022921275575274]}, "direct2": -0.0025097046211243444, "cov2": -0.001459331995768022, "cov2_ci": [-0.003946258797672463, 0.0009986223828046818]}, "Qwen3-0.6B@T0.6": {"prompts_all": 120, "prompts_ge8": 119, "diag_mean": -0.0023561433906682315, "diag_ci": [-0.00615505996195732, 0.0013621648686489422], "diag_mean_ge8": -0.002357783815127571, "K2": {"prompts": 120, "paper": 2.445162920635679, "repaired": 2.452099934479686, "bias_pct": -0.2829009432471996, "bias_ci": [-0.016541348563300237, 0.0025752689855461012]}, "K4": {"prompts": 120, "paper": 3.4285924022302687, "repaired": 3.4450756573827013, "bias_pct": -0.4784584372511391, "bias_ci": [-0.04008779333386828, 0.007195944194335905]}, "K8": {"prompts": 119, "paper": 4.676829528324981, "repaired": 4.71559350157472, "bias_pct": -0.822038058131902, "bias_ci": [-0.08884155133767115, 0.007089215048986298]}, "direct2": -0.006937013844007313, "cov2": -0.0017636214251278977, "cov2_ci": [-0.004661472111263034, 0.0010602062178503428]}, "Qwen3-0.6B@T1.0": {"prompts_all": 120, "prompts_ge8": 119, "diag_mean": -0.001262815424519011, "diag_ci": [-0.004645825289916796, 0.0020320828544565443], "diag_mean_ge8": -0.0012636947453617538, "K2": {"prompts": 120, "paper": 2.400850671963356, "repaired": 2.4049514496466777, "bias_pct": -0.17051394879193937, "bias_ci": [-0.012397763262825844, 0.004071135534022995]}, "K4": {"prompts": 120, "paper": 3.322717088770038, "repaired": 3.3316097850467217, "bias_pct": -0.26691890258567774, "bias_ci": [-0.028117262123259597, 0.010244078648110264]}, "K8": {"prompts": 119, "paper": 4.44898308202752, "repaired": 4.46840080493106, "bias_pct": -0.43455642748323475, "bias_ci": [-0.05674222654622534, 0.015679454406789386]}, "direct2": -0.0041007776833213855, "cov2": -0.0008341090816312308, "cov2_ci": [-0.0033114763720638787, 0.0015820730089746238]}, "Qwen3-0.6B@T1.4": {"prompts_all": 120, "prompts_ge8": 119, "diag_mean": -0.0007177795644257729, "diag_ci": [-0.003737476725898851, 0.002189917612378831], "diag_mean_ge8": -0.000718279387200584, "K2": {"prompts": 120, "paper": 2.2770958814070204, "repaired": 2.279156718039155, "bias_pct": -0.09042101474741049, "bias_ci": [-0.0090733334332883, 0.004801313687719899]}, "K4": {"prompts": 120, "paper": 3.046097472495966, "repaired": 3.0494476504172967, "bias_pct": -0.1098617948359415, "bias_ci": [-0.018262830546356093, 0.011374857796961565]}, "K8": {"prompts": 119, "paper": 3.9131971073455802, "repaired": 3.9181862601179764, "bias_pct": -0.1273332210665723, "bias_ci": [-0.03234702917181382, 0.02007675964545545]}, "direct2": -0.0020608366321349172, "cov2": -0.0003725444320121299, "cov2_ci": [-0.00234015174365779, 0.001546088850143656]}}, "rank_paper_K2": ["Qwen3-0.6B@T0.6", "Qwen3-0.6B@T1.0", "Qwen3-0.6B-Base@T1.0", "Qwen3-0.6B@T1.4"], "rank_true_K2": ["Qwen3-0.6B@T0.6", "Qwen3-0.6B@T1.0", "Qwen3-0.6B-Base@T1.0", "Qwen3-0.6B@T1.4"], "rank_paper_K4": ["Qwen3-0.6B@T0.6", "Qwen3-0.6B@T1.0", "Qwen3-0.6B-Base@T1.0", "Qwen3-0.6B@T1.4"], "rank_true_K4": ["Qwen3-0.6B@T0.6", "Qwen3-0.6B@T1.0", "Qwen3-0.6B-Base@T1.0", "Qwen3-0.6B@T1.4"], "rank_paper_K8": ["Qwen3-0.6B@T0.6", "Qwen3-0.6B@T1.0", "Qwen3-0.6B-Base@T1.0", "Qwen3-0.6B@T1.4"], "rank_true_K8": ["Qwen3-0.6B@T0.6", "Qwen3-0.6B@T1.0", "Qwen3-0.6B-Base@T1.0", "Qwen3-0.6B@T1.4"]}, "m2_sss": {"n_tokens": 10059, "tv_mean": 0.08252621980661572, "tv_median": 0.01786904977595271, "tv_p90": 0.25335900966306674, "tv_max": 0.9858525424945671, "ref_to_opt_mean": 0.2264963612987382, "ratio_of_means": 0.3643600247412693, "ratio_ci": [0.35187331265702915, 0.3773716645884292], "P_mass_minmax": [0.9999996768726263, 1.0000006412128177]}, "m3_target": {"n_positions": 10059, "pairs": 191120, "discordant_frac": 0.015241732942653831, "lin_a": 0.9982437987178453, "lin_b": 0.3504795114653572, "lin_r2": 0.8995852008936405, "maxp_range_at_fixed_H": {"H[0.0,0.1)": {"n": 6163, "maxp_min": 0.9795351624488831, "maxp_max": 1.0}, "H[0.1,0.2)": {"n": 574, "maxp_min": 0.9495933651924133, "maxp_max": 0.9860643148422241}, "H[0.2,0.30000000000000004)": {"n": 374, "maxp_min": 0.9121562838554382, "maxp_max": 0.9682189226150513}, "H[0.3,0.4)": {"n": 315, "maxp_min": 0.8640176057815552, "maxp_max": 0.9489142894744873}, "H[0.4,0.5)": {"n": 314, "maxp_min": 0.8007305860519409, "maxp_max": 0.9323768019676208}, "H[0.5,0.6)": {"n": 352, "maxp_min": 0.7145266532897949, "maxp_max": 0.9108546376228333}, "H[0.6,0.7)": {"n": 458, "maxp_min": 0.5003601908683777, "maxp_max": 0.9057227969169617}, "H[0.7,0.7999999999999999)": {"n": 294, "maxp_min": 0.49215906858444214, "maxp_max": 0.8798739314079285}, "H[0.8,0.9)": {"n": 223, "maxp_min": 0.4853832721710205, "maxp_max": 0.8365848064422607}, "H[0.9,1.0)": {"n": 166, "maxp_min": 0.4607471227645874, "maxp_max": 0.8398619294166565}, "H[1.0,1.1)": {"n": 169, "maxp_min": 0.39673691987991333, "maxp_max": 0.8191019892692566}, "H[1.1,1.2000000000000002)": {"n": 111, "maxp_min": 0.34136274456977844, "maxp_max": 0.7375801801681519}, "H[1.2,1.3)": {"n": 104, "maxp_min": 0.3579782247543335, "maxp_max": 0.7799926996231079}, "H[1.3,1.4000000000000001)": {"n": 73, "maxp_min": 0.27294763922691345, "maxp_max": 0.6843871474266052}, "H[1.4,1.5)": {"n": 82, "maxp_min": 0.3259684443473816, "maxp_max": 0.6712837815284729}, "H[1.5,1.6)": {"n": 55, "maxp_min": 0.2821676433086395, "maxp_max": 0.6807182431221008}, "H[1.6,1.7000000000000002)": {"n": 41, "maxp_min": 0.24231304228305817, "maxp_max": 0.6253340244293213}, "H[1.7,1.8)": {"n": 34, "maxp_min": 0.27061229944229126, "maxp_max": 0.6340546011924744}, "H[1.8,1.9000000000000001)": {"n": 22, "maxp_min": 0.254335880279541, "maxp_max": 0.6155396103858948}, "H[1.9,2.0)": {"n": 20, "maxp_min": 0.2530820667743683, "maxp_max": 0.515778660774231}, "H[2.0,2.1)": {"n": 27, "maxp_min": 0.26612311601638794, "maxp_max": 0.6276606917381287}, "H[2.2,2.3000000000000003)": {"n": 22, "maxp_min": 0.19646799564361572, "maxp_max": 0.4700315594673157}}}, "n_prompts": 120, "gen_len": [84, 96, 96, 9, 96, 48, 96, 96, 96, 96, 96, 96, 77, 96, 7, 34, 61, 96, 96, 96, 57, 53, 15, 96, 10, 96, 96, 96, 96, 96, 96, 36, 13, 18, 96, 96, 96, 26, 55, 96, 96, 64, 96, 96, 96, 96, 96, 96, 18, 96, 96, 96, 15, 96, 96, 96, 84, 96, 96, 79, 96, 96, 25, 96, 96, 31, 96, 96, 96, 41, 96, 96, 71, 96, 58, 96, 96, 96, 76, 77, 96, 81, 96, 96, 96, 96, 96, 96, 96, 96, 96, 96, 96, 96, 96, 96, 96, 96, 96, 96, 96, 96, 96, 96, 96, 96, 96, 96, 96, 96, 96, 96, 96, 96, 96, 96, 96, 96, 96, 96], "short_prompts": {"g<3": 0, "g<8": 1}, "cache_vs_full": {"max_abs_prob_diff": 3.483891487121582e-05, "mean_tv": 1.550789619035259e-06}, "eos": [151643, 151645], "roles_m2": ["Qwen/Qwen3-1.7B-Base", "Qwen/Qwen3-0.6B-Base", "Qwen/Qwen3-0.6B"], "seed": 1086, "seconds": 1225.4960629940033}
+result_v5.jsonl:   0%|          | 0.00/17.3k [00:00<?, ?B/s]
+[ 1243.6s] PUSH verified 17274 f7caa5d892c7ded0ee817d7521f991e860e5998720a57a7259a6ed2b8ffa53b9
+config.json:   0%|          | 0.00/908 [00:00<?, ?B/s]
+tokenizer_config.json:   0%|          | 0.00/3.76k [00:00<?, ?B/s]
+vocab.json:   0%|          | 0.00/801k [00:00<?, ?B/s]
+merges.txt:   0%|          | 0.00/466k [00:00<?, ?B/s]
+special_tokens_map.json:   0%|          | 0.00/655 [00:00<?, ?B/s]
+tokenizer.json:   0%|          | 0.00/2.10M [00:00<?, ?B/s]
+generation_config.json:   0%|          | 0.00/132 [00:00<?, ?B/s]
+[ 1251.4s] smollm2 eos ids [2] target generation_config (ignored): {'repetition_penalty': None, 'temperature': None, 'top_p': None, 'top_k': None}
+config.json:   0%|          | 0.00/689 [00:00<?, ?B/s]
+tokenizer_config.json:   0%|          | 0.00/3.66k [00:00<?, ?B/s]
+vocab.json:   0%|          | 0.00/801k [00:00<?, ?B/s]
+merges.txt:   0%|          | 0.00/466k [00:00<?, ?B/s]
+special_tokens_map.json:   0%|          | 0.00/831 [00:00<?, ?B/s]
+tokenizer.json:   0%|          | 0.00/2.10M [00:00<?, ?B/s]
+config.json:   0%|          | 0.00/861 [00:00<?, ?B/s]
+tokenizer_config.json:   0%|          | 0.00/3.76k [00:00<?, ?B/s]
+vocab.json:   0%|          | 0.00/801k [00:00<?, ?B/s]
+merges.txt:   0%|          | 0.00/466k [00:00<?, ?B/s]
+special_tokens_map.json:   0%|          | 0.00/655 [00:00<?, ?B/s]
+tokenizer.json:   0%|          | 0.00/2.10M [00:00<?, ?B/s]
+config.json:   0%|          | 0.00/635 [00:00<?, ?B/s]
+tokenizer_config.json:   0%|          | 0.00/3.66k [00:00<?, ?B/s]
+vocab.json:   0%|          | 0.00/801k [00:00<?, ?B/s]
+merges.txt:   0%|          | 0.00/466k [00:00<?, ?B/s]
+special_tokens_map.json:   0%|          | 0.00/831 [00:00<?, ?B/s]
+tokenizer.json:   0%|          | 0.00/2.10M [00:00<?, ?B/s]
+config.json:   0%|          | 0.00/846 [00:00<?, ?B/s]
+tokenizer_config.json:   0%|          | 0.00/3.76k [00:00<?, ?B/s]
+vocab.json:   0%|          | 0.00/801k [00:00<?, ?B/s]
+merges.txt:   0%|          | 0.00/466k [00:00<?, ?B/s]
+special_tokens_map.json:   0%|          | 0.00/655 [00:00<?, ?B/s]
+tokenizer.json:   0%|          | 0.00/2.10M [00:00<?, ?B/s]
+model.safetensors: reconstructing file:   0%|          |  0.00B / 3.42GB        
+model.safetensors: downloading bytes:           |  0.00B            
+Loading weights:   0%|          | 0/218 [00:00<?, ?it/s]
+[ 1296.4s] loaded HuggingFaceTB/SmolLM2-1.7B-Instruct
+model.safetensors: reconstructing file:   0%|          |  0.00B /  269MB        
+model.safetensors: downloading bytes:           |  0.00B            
+Loading weights:   0%|          | 0/272 [00:00<?, ?it/s]
+generation_config.json:   0%|          | 0.00/132 [00:00<?, ?B/s]
+[ 1301.2s] loaded HuggingFaceTB/SmolLM2-135M-Instruct
+model.safetensors: reconstructing file:   0%|          |  0.00B /  724MB        
+model.safetensors: downloading bytes:           |  0.00B            
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]
+generation_config.json:   0%|          | 0.00/111 [00:00<?, ?B/s]
+[ 1307.4s] loaded HuggingFaceTB/SmolLM2-360M
+model.safetensors: reconstructing file:   0%|          |  0.00B /  724MB        
+model.safetensors: downloading bytes:           |  0.00B            
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]
+generation_config.json:   0%|          | 0.00/132 [00:00<?, ?B/s]
+[ 1313.4s] loaded HuggingFaceTB/SmolLM2-360M-Instruct
+/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py:1794: FutureWarning: `past_key_values` is deprecated and will be removed in version 5.40.0 for `LlamaForCausalLM.forward`. Use `cache` instead.
+  return forward_call(*args, **kwargs)
+[ 1314.1s] smollm2 phase 1 prompt 0
+[ 1323.9s] smollm2 phase 1 prompt 5
+[ 1338.5s] smollm2 phase 1 prompt 10
+[ 1348.5s] smollm2 phase 1 prompt 15
+[ 1361.2s] smollm2 phase 1 prompt 20
+[ 1372.2s] smollm2 phase 1 prompt 25
+[ 1388.5s] smollm2 phase 1 prompt 30
+[ 1395.6s] smollm2 phase 1 prompt 35
+[ 1409.0s] smollm2 phase 1 prompt 40
+[ 1422.0s] smollm2 phase 1 prompt 45
+[ 1435.9s] smollm2 phase 1 prompt 50
+[ 1449.6s] smollm2 phase 1 prompt 55
+[ 1461.0s] smollm2 phase 1 prompt 60
+[ 1472.0s] smollm2 phase 1 prompt 65
+[ 1483.8s] smollm2 phase 1 prompt 70
+[ 1498.3s] smollm2 phase 1 prompt 75
+[ 1512.7s] smollm2 phase 1 prompt 80
+[ 1528.5s] smollm2 phase 1 prompt 85
+[ 1543.4s] smollm2 phase 1 prompt 90
+[ 1560.0s] smollm2 phase 1 prompt 95
+[ 1576.7s] smollm2 phase 1 prompt 100
+[ 1592.4s] smollm2 phase 1 prompt 105
+[ 1608.1s] smollm2 phase 1 prompt 110
+[ 1624.8s] smollm2 phase 1 prompt 115
+model.safetensors: reconstructing file:   0%|          |  0.00B / 3.42GB        
+model.safetensors: downloading bytes:           |  0.00B            
+Loading weights:   0%|          | 0/218 [00:00<?, ?it/s]
+generation_config.json:   0%|          | 0.00/111 [00:00<?, ?B/s]
+[ 1787.9s] loaded HuggingFaceTB/SmolLM2-1.7B
+[ 1788.0s] smollm2 phase 2 0
+[ 1791.3s] smollm2 phase 2 25
+[ 1794.7s] smollm2 phase 2 50
+[ 1798.1s] smollm2 phase 2 75
+[ 1802.2s] smollm2 phase 2 100
+RESULT_JSON smollm2 {"m1": {"drafters": {"SmolLM2-135M-Instruct@T1.0": {"prompts_all": 120, "prompts_ge8": 119, "diag_mean": -0.001356293081146933, "diag_ci": [-0.005746261400468957, 0.003210971605049256], "diag_mean_ge8": -0.001353617270495084, "K2": {"prompts": 120, "paper": 2.2550504816692603, "repaired": 2.2582850487755426, "bias_pct": -0.14323112611652755, "bias_ci": [-0.014324855045244594, 0.007810565746814784]}, "K4": {"prompts": 120, "paper": 2.95928868400679, "repaired": 2.9639309283382147, "bias_pct": -0.1566245787659959, "bias_ci": [-0.03152094045878672, 0.020660825991326258]}, "K8": {"prompts": 119, "paper": 3.6071563768015324, "repaired": 3.6154267383908003, "bias_pct": -0.22875201705646608, "bias_ci": [-0.06160300723348048, 0.0437382257103255]}, "direct2": -0.003234567106282435, "cov2": 0.00043568083612917146, "cov2_ci": [-0.0030153139523987774, 0.00387513411942066]}, "SmolLM2-360M-Instruct@T0.6": {"prompts_all": 120, "prompts_ge8": 119, "diag_mean": -0.002107293350660467, "diag_ci": [-0.0075420267962370705, 0.003254721975226413], "diag_mean_ge8": -0.0020961302387084084, "K2": {"prompts": 120, "paper": 2.370900710614017, "repaired": 2.3751496063354236, "bias_pct": -0.17888960384108143, "bias_ci": [-0.017877865524884073, 0.009542281411201668]}, "K4": {"prompts": 120, "paper": 3.23938816450865, "repaired": 3.248541674724758, "bias_pct": -0.28177290404881594, "bias_ci": [-0.043730608589559225, 0.02478992125960008]}, "K8": {"prompts": 119, "paper": 4.202045966680773, "repaired": 4.233238561082205, "bias_pct": -0.7368494345723287, "bias_ci": [-0.10425688229524303, 0.04053161027890341]}, "direct2": -0.0042488957214064935, "cov2": -0.0011692197581802243, "cov2_ci": [-0.005582604614506536, 0.003011767397327993]}, "SmolLM2-360M-Instruct@T1.0": {"prompts_all": 120, "prompts_ge8": 119, "diag_mean": -0.0008535025648923952, "diag_ci": [-0.005167753919906302, 0.0032531287022310373], "diag_mean_ge8": -0.0008468898817030385, "K2": {"prompts": 120, "paper": 2.404944555814683, "repaired": 2.4063418817369686, "bias_pct": -0.05806847035704221, "bias_ci": [-0.012204924182653612, 0.00921579109667254]}, "K4": {"prompts": 120, "paper": 3.3121513353221417, "repaired": 3.312395910819327, "bias_pct": -0.0073836432531115825, "bias_ci": [-0.027612409024829074, 0.025317593515384887]}, "K8": {"prompts": 119, "paper": 4.321033467285018, "repaired": 4.325138363642868, "bias_pct": -0.09490786219362723, "bias_ci": [-0.06299163319744416, 0.05375364863453673]}, "direct2": -0.0013973259222856377, "cov2": -0.0003896382474811936, "cov2_ci": [-0.0038644801316532135, 0.002994436095628231]}, "SmolLM2-360M-Instruct@T1.4": {"prompts_all": 120, "prompts_ge8": 119, "diag_mean": 0.0004409645456909148, "diag_ci": [-0.0032859848496628674, 0.004066271702061921], "diag_mean_ge8": 0.0004370402941529928, "K2": {"prompts": 120, "paper": 2.1679543073231033, "repaired": 2.166754582763276, "bias_pct": 0.055369656045556326, "bias_ci": [-0.007342997622763786, 0.009651668986375442]}, "K4": {"prompts": 120, "paper": 2.7788332010591352, "repaired": 2.7746938028864028, "bias_pct": 0.1491839628728231, "bias_ci": [-0.014849185122708903, 0.02281690728454344]}, "K8": {"prompts": 119, "paper": 3.314637371590562, "repaired": 3.306827277785954, "bias_pct": 0.23618088120518355, "bias_ci": [-0.028857239783316932, 0.0423077854209227]}, "direct2": 0.0011997245598275154, "cov2": 0.00046472302911957947, "cov2_ci": [-0.0020233996214173893, 0.003035001894213679]}, "SmolLM2-360M@T1.0": {"prompts_all": 120, "prompts_ge8": 119, "diag_mean": 0.004025815039103352, "diag_ci": [0.00043778617251663933, 0.007785020954071721], "diag_mean_ge8": 0.004029216112255777, "K2": {"prompts": 120, "paper": 2.0892283295978076, "repaired": 2.0789257800302807, "bias_pct": 0.4955708215507615, "bias_ci": [0.0015675406533257749, 0.01886941610586525]}, "K4": {"prompts": 120, "paper": 2.621782360949499, "repaired": 2.59916372141243, "bias_pct": 0.8702275793837755, "bias_ci": [0.003490845029822952, 0.041334500927358346]}, "K8": {"prompts": 119, "paper": 3.0383670387041777, "repaired": 3.0032095945988955, "bias_pct": 1.1706623529876392, "bias_ci": [-0.00028299233740118076, 0.06974533273207945]}, "direct2": 0.010302549567527136, "cov2": 0.0035561972972118225, "cov2_ci": [0.0009644058441586541, 0.006132919111470173]}}, "rank_paper_K2": ["SmolLM2-360M-Instruct@T1.0", "SmolLM2-360M-Instruct@T0.6", "SmolLM2-135M-Instruct@T1.0", "SmolLM2-360M-Instruct@T1.4", "SmolLM2-360M@T1.0"], "rank_true_K2": ["SmolLM2-360M-Instruct@T1.0", "SmolLM2-360M-Instruct@T0.6", "SmolLM2-135M-Instruct@T1.0", "SmolLM2-360M-Instruct@T1.4", "SmolLM2-360M@T1.0"], "rank_paper_K4": ["SmolLM2-360M-Instruct@T1.0", "SmolLM2-360M-Instruct@T0.6", "SmolLM2-135M-Instruct@T1.0", "SmolLM2-360M-Instruct@T1.4", "SmolLM2-360M@T1.0"], "rank_true_K4": ["SmolLM2-360M-Instruct@T1.0", "SmolLM2-360M-Instruct@T0.6", "SmolLM2-135M-Instruct@T1.0", "SmolLM2-360M-Instruct@T1.4", "SmolLM2-360M@T1.0"], "rank_paper_K8": ["SmolLM2-360M-Instruct@T1.0", "SmolLM2-360M-Instruct@T0.6", "SmolLM2-135M-Instruct@T1.0", "SmolLM2-360M-Instruct@T1.4", "SmolLM2-360M@T1.0"], "rank_true_K8": ["SmolLM2-360M-Instruct@T1.0", "SmolLM2-360M-Instruct@T0.6", "SmolLM2-135M-Instruct@T1.0", "SmolLM2-360M-Instruct@T1.4", "SmolLM2-360M@T1.0"]}, "m2_sss": {"n_tokens": 9311, "tv_mean": 0.178528792328649, "tv_median": 0.11829991321585526, "tv_p90": 0.4435381038403376, "tv_max": 0.9835608117787743, "ref_to_opt_mean": 0.39677347920845785, "ratio_of_means": 0.44995142489060636, "ratio_ci": [0.43198095074056936, 0.46819101382299877], "P_mass_minmax": [0.999999635821575, 1.0000005501048634]}, "m3_target": {"n_positions": 9311, "pairs": 199976, "discordant_frac": 0.0482657918950274, "lin_a": 0.9741321493842459, "lin_b": 0.2491358944615865, "lin_r2": 0.8845574748642175, "maxp_range_at_fixed_H": {"H[0.0,0.1)": {"n": 2776, "maxp_min": 0.9806736707687378, "maxp_max": 1.0}, "H[0.1,0.2)": {"n": 479, "maxp_min": 0.9512680768966675, "maxp_max": 0.98935866355896}, "H[0.2,0.30000000000000004)": {"n": 403, "maxp_min": 0.9124531745910645, "maxp_max": 0.9756790995597839}, "H[0.3,0.4)": {"n": 328, "maxp_min": 0.8689466714859009, "maxp_max": 0.9660417437553406}, "H[0.4,0.5)": {"n": 291, "maxp_min": 0.8116249442100525, "maxp_max": 0.9470292329788208}, "H[0.5,0.6)": {"n": 303, "maxp_min": 0.7317202687263489, "maxp_max": 0.9312891960144043}, "H[0.6,0.7)": {"n": 291, "maxp_min": 0.5066638588905334, "maxp_max": 0.9065443873405457}, "H[0.7,0.7999999999999999)": {"n": 307, "maxp_min": 0.4998767673969269, "maxp_max": 0.8996598124504089}, "H[0.8,0.9)": {"n": 283, "maxp_min": 0.48111408948898315, "maxp_max": 0.8759555220603943}, "H[0.9,1.0)": {"n": 280, "maxp_min": 0.4487113356590271, "maxp_max": 0.8596632480621338}, "H[1.0,1.1)": {"n": 284, "maxp_min": 0.40227165818214417, "maxp_max": 0.8466066718101501}, "H[1.1,1.2000000000000002)": {"n": 263, "maxp_min": 0.37524133920669556, "maxp_max": 0.8316301107406616}, "H[1.2,1.3)": {"n": 253, "maxp_min": 0.33468353748321533, "maxp_max": 0.8496735095977783}, "H[1.3,1.4000000000000001)": {"n": 202, "maxp_min": 0.31439077854156494, "maxp_max": 0.7964227199554443}, "H[1.4,1.5)": {"n": 203, "maxp_min": 0.3159714341163635, "maxp_max": 0.7729593515396118}, "H[1.5,1.6)": {"n": 219, "maxp_min": 0.3153175413608551, "maxp_max": 0.7587332725524902}, "H[1.6,1.7000000000000002)": {"n": 195, "maxp_min": 0.2555709183216095, "maxp_max": 0.7512004375457764}, "H[1.7,1.8)": {"n": 186, "maxp_min": 0.2645156681537628, "maxp_max": 0.7176061868667603}, "H[1.8,1.9000000000000001)": {"n": 181, "maxp_min": 0.2568390667438507, "maxp_max": 0.7478170394897461}, "H[1.9,2.0)": {"n": 149, "maxp_min": 0.23421460390090942, "maxp_max": 0.6892651915550232}, "H[2.0,2.1)": {"n": 149, "maxp_min": 0.2085818350315094, "maxp_max": 0.6873088479042053}, "H[2.1,2.2)": {"n": 134, "maxp_min": 0.21419568359851837, "maxp_max": 0.6244916319847107}, "H[2.2,2.3000000000000003)": {"n": 144, "maxp_min": 0.18461914360523224, "maxp_max": 0.616693377494812}, "H[2.3,2.4)": {"n": 103, "maxp_min": 0.18983441591262817, "maxp_max": 0.5786311030387878}, "H[2.4,2.5)": {"n": 106, "maxp_min": 0.15329594910144806, "maxp_max": 0.5606878995895386}, "H[2.5,2.6)": {"n": 95, "maxp_min": 0.18841946125030518, "maxp_max": 0.6187049150466919}, "H[2.6,2.7)": {"n": 74, "maxp_min": 0.15580080449581146, "maxp_max": 0.5218531489372253}, "H[2.7,2.8000000000000003)": {"n": 81, "maxp_min": 0.1756831258535385, "maxp_max": 0.547201931476593}, "H[2.8,2.9)": {"n": 62, "maxp_min": 0.17170970141887665, "maxp_max": 0.5255471467971802}, "H[2.9,3.0)": {"n": 60, "maxp_min": 0.15033218264579773, "maxp_max": 0.44551873207092285}, "H[3.0,3.1)": {"n": 53, "maxp_min": 0.13038428127765656, "maxp_max": 0.4659804105758667}, "H[3.1,3.2)": {"n": 55, "maxp_min": 0.1235496923327446, "maxp_max": 0.46402814984321594}, "H[3.2,3.3000000000000003)": {"n": 45, "maxp_min": 0.11413807421922684, "maxp_max": 0.35699161887168884}, "H[3.3,3.4)": {"n": 38, "maxp_min": 0.15273021161556244, "maxp_max": 0.46022018790245056}, "H[3.4,3.5)": {"n": 46, "maxp_min": 0.12016788870096207, "maxp_max": 0.41336795687675476}, "H[3.5,3.6)": {"n": 31, "maxp_min": 0.12538199126720428, "maxp_max": 0.37105414271354675}, "H[3.6,3.7)": {"n": 27, "maxp_min": 0.11699442565441132, "maxp_max": 0.4140925705432892}, "H[3.7,3.8000000000000003)": {"n": 23, "maxp_min": 0.11575360596179962, "maxp_max": 0.3550202250480652}}}, "n_prompts": 120, "gen_len": [12, 40, 96, 14, 96, 29, 96, 96, 45, 96, 96, 96, 63, 17, 7, 96, 13, 96, 96, 96, 62, 60, 29, 96, 28, 96, 96, 96, 96, 96, 96, 10, 23, 22, 38, 96, 96, 36, 65, 96, 96, 69, 96, 96, 22, 96, 96, 96, 20, 96, 96, 96, 16, 96, 96, 93, 19, 96, 96, 16, 96, 96, 9, 96, 96, 17, 96, 9, 96, 41, 96, 96, 96, 96, 42, 96, 96, 96, 54, 96, 78, 73, 96, 96, 96, 96, 96, 60, 96, 82, 96, 96, 96, 96, 96, 96, 96, 96, 96, 96, 96, 68, 96, 96, 96, 96, 67, 96, 96, 96, 96, 96, 96, 96, 96, 96, 87, 96, 96, 76], "short_prompts": {"g<3": 0, "g<8": 1}, "cache_vs_full": {"max_abs_prob_diff": 2.0712614059448242e-05, "mean_tv": 2.3038130707069393e-06}, "eos": [2], "roles_m2": ["HuggingFaceTB/SmolLM2-1.7B", "HuggingFaceTB/SmolLM2-360M", "HuggingFaceTB/SmolLM2-360M-Instruct"], "seed": 1086, "seconds": 1805.6923718452454}
+result_v5.jsonl:   0%|          | 0.00/27.5k [00:00<?, ?B/s]
+[ 1813.9s] PUSH verified 27473 09eb7d3fc2ebb37e032521420f06dd672758026818fbfdf59bb399328e59a540
+[ 1814.4s] all done
+[colab] Stopping session 'run5'...
+[colab] Session terminated.
+exit=0 gpu=L4 Sun Dec 27 15:31:23 PST 2026

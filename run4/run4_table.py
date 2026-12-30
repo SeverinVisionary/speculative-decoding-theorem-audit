@@ -50,6 +50,7 @@ root = os.path.dirname(here)
 src = {"1": ("INVALID_runs_1-3/result.json", "INVALID_runs_1-3/run.log"), "2": ("../sss/result_v2.jsonl", "../sss/run_v2.log"),
        "3": ("INVALID_runs_1-3/result_v3.jsonl", "INVALID_runs_1-3/run_v3.log"), "4": ("result_v4.jsonl", "run_v4.log")}
 for r in csv.DictReader(open(os.path.join(root, "cost", "gpu_runs.tsv")), delimiter="\t"):
+    if r["run"] not in src: continue   # runs 5 and 6 are checked by run6/run6_table.py
     res, log = (os.path.join(here, x) for x in src[r["run"]])
     secs = max(float(s) for s in re.findall(r'"seconds": ([0-9.]+)', open(res).read()))
     gpu = re.search(r"GPU Tesla (\w+)", open(log).read()).group(1)

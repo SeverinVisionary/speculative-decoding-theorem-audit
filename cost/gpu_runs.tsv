@@ -1,5 +1,7 @@
 run	script	gpu	minutes_to_last_result	status	used_for
 1	run4/INVALID_runs_1-3/real_models.py	T4	20.2	INVALID for 2510.20064 (repetition penalty); SSS figures reproduced by run 2	none in the paper
-2	sss/real_models_v2.py	T4	50.0	SSS and entropy figures valid; 2510.20064 Qwen2.5 rows INVALID	SSS distances, entropy fit R^2
+2	sss/real_models_v2.py	T4	50.0	SSS and entropy figures valid; 2510.20064 Qwen2.5 rows INVALID	SSS distances and entropy fit R^2 in paper v1.0; superseded by run 6
 3	run4/INVALID_runs_1-3/real_models_v3.py	T4	26.9	R1c check that exposed the defect	the repetition-penalty finding
-4	run4/real_models_v4.py	T4	33.2	valid	run 4 bias and ranking
+4	run4/real_models_v4.py	T4	33.2	valid	bias and ranking in paper v1.0; superseded by run 6
+5	run6/run5_failed_gate/real_models_v5.py	L4	30.1	failed its preregistered gate (9 of 14 drafters, on the threshold, interval and covariance conditions)	none in the paper
+6	run6/real_models_v6.py	A100	75.4	valid, gate passed	SSS distances, entropy fit R^2, 2510.20064 bias and ranking
